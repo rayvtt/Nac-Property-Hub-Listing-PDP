@@ -10,6 +10,26 @@ Weekly VN immigration-investment SEO rank reviews (most recent first).
 - **Regressions**: —
 - **Content gaps** (no page yet): hộ chiếu thứ hai, thị thực vàng, golden visa là gì, eb-5, thẻ xanh mỹ, đầu tư định cư mỹ, đầu tư định cư canada
 - **Quick wins** (striking 4–10, one push to top-3): —
+## 2026-11-29 — Execution tick: on-page audit of the 10 brochure targets; 6 brochure titles now carry their keyword (Brochures PR #448)
+
+**De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-23 snapshot: 0/47 in top-3, 47 not ranking. I did not re-measure. **Nothing to defend.**
+
+**Why this item:** the 11-28 plan. The Cyprus/Singapore/UK/Greece copy calls are still waiting on Ray, so I ran the brochure audit.
+
+**Audit (live fetch of the 10 brochure keyword targets; title, meta, H1, canonical, robots, exact phrase):** all 10 return 200, are indexable and have one `<h1>`; the 9 brochures are self-canonical (the `/brochures/` index served the WAF challenge to the audit, so I checked its title from source: it carries the phrase). The exact phrase was missing from the title on 6:
+- `quốc tịch antigua`, `định cư ý`, `mm2h là gì` (P1), `golden visa new zealand` + `đầu tư định cư new zealand`, `quốc tịch st kitts và nevis`, `định cư montenegro`.
+- Malta (`malta mprp`) and Thailand (`thái lan ltr visa`) already had it.
+
+**Shipped (Brochures PR #448, open):** the 6 titles now lead with the keyword, 54–65 chars (e.g. `MM2H Là Gì? Malaysia My Second Home — Cư Trú Dài Hạn | NAC`; `Golden Visa New Zealand — Đầu Tư Định Cư New Zealand 2026 | NAC`). The NZ `setLang` VI title was updated too. Parity check is 15/15 on all 6. Titles are hand-set in the HTML; no tool rewrites them. **Merge was denied for this session**, so it needs Ray. Merging to `main` fires `wp-sync`. **Undo:** revert the PR.
+
+**Also found, not changed:** 5 brochure meta descriptions run past ~160 chars and get cut in the SERP: Thailand 310, Malta 266, New Zealand 259, St Kitts 181, Montenegro 171. The keyword sits in the first 100 chars on all 5, so this is low priority.
+
+**Indexation check:** nothing new went live since 11-28 (PR #484 is still open; the 2 explainers are drafts).
+
+**Still blocked on Ray (unchanged):** the 11-28 list, plus merging PDP PR #484 and Brochures PR #448.
+
+**Next:** if Ray agrees, the Cyprus keyword and the 3 CLP copy items. Otherwise, trim the 5 long brochure meta descriptions (keyword first, ≤160 chars).
+
 ## 2026-11-28 — Execution tick: on-page audit of the 12 country-page targets; Greece title now carries "golden visa hy lạp"
 
 **De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-23 snapshot: 0/47 in top-3, 47 not ranking. I did not re-measure. **Nothing to defend.**
