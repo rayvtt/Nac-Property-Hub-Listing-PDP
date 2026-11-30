@@ -10,6 +10,27 @@ Weekly VN immigration-investment SEO rank reviews (most recent first).
 - **Regressions**: —
 - **Content gaps** (no page yet): hộ chiếu thứ hai, thị thực vàng, golden visa là gì, eb-5, thẻ xanh mỹ, đầu tư định cư mỹ, đầu tư định cư canada
 - **Quick wins** (striking 4–10, one push to top-3): —
+## 2026-11-30 — Execution tick: 5 long brochure meta descriptions trimmed to ≤160 chars (Brochures PR #450)
+
+**De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-23 snapshot: 0/47 in top-3, 47 not ranking. I did not re-measure. **Nothing to defend.**
+
+**Why this item:** the 11-29 plan. The Cyprus keyword and the 3 CLP copy items are still waiting on Ray.
+
+**Shipped (Brochures PR #450, open, stacked on #448):** these 5 meta descriptions now start with the tracked keyword:
+- Thailand: 310 → 158 chars
+- Malta: 266 → 159
+- New Zealand: 259 → 158
+- St Kitts: 181 → 150
+- Montenegro: 171 → 154
+
+They use the same facts as before. I dropped two claims: Malta's "duy nhất" absolute and Montenegro's "ứng viên EU 2028" forecast (hard rule #12). The claims scanner finds 0 absolutes in the new text, and parity is 15/15. **Undo:** revert the PR.
+
+**Indexation check:** I fetched all 27 keyword target URLs live. 26 return 200. The Malta CLP still 301s (#1524). Nothing new went live since 11-28: PRs #484, #485, #448 and #450 are open, and the 2 explainers are still drafts.
+
+**Still blocked on Ray (unchanged):** the 11-28 list, plus merging PDP #484/#485 and Brochures #448 → #450, in that order.
+
+**Next:** the on-page queue is close to empty until Ray merges or decides. Next run: expand `goal-keywords.json` with real VN query data from GSC, or audit the og/twitter titles on the 6 retitled brochures so they match the #448 titles.
+
 ## 2026-11-29 — Execution tick: on-page audit of the 10 brochure targets; 6 brochure titles now carry their keyword (Brochures PR #448)
 
 **De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-23 snapshot: 0/47 in top-3, 47 not ranking. I did not re-measure. **Nothing to defend.**
