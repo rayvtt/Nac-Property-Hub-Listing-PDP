@@ -10,6 +10,24 @@ Weekly VN immigration-investment SEO rank reviews (most recent first).
 - **Regressions**: —
 - **Content gaps** (no page yet): hộ chiếu thứ hai, thị thực vàng, golden visa là gì, eb-5, thẻ xanh mỹ, đầu tư định cư mỹ, đầu tư định cư canada
 - **Quick wins** (striking 4–10, one push to top-3): —
+## 2026-12-01 — Execution tick: og/twitter tags match the keyword titles on 6 brochures (Brochures PR #456)
+
+**De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-30 snapshot (GSC 11-02 → 11-29): 0/47 in top-3, 47 with no exact-query impressions. I did not re-measure. **Nothing to defend.**
+
+**Why this item:** the 11-30 plan (audit og/twitter on the 6 brochures retitled in #448).
+
+**Shipped (Brochures PR #456, open, stacked on #450 → #448):**
+- **New Zealand:** og/twitter title + description and the JSON-LD `headline` were English and off-keyword ("New Zealand Golden Visa 2026 — Active Investor Plus Visa | NZD $5M Residency Guide"). They now mirror the VI keyword title and meta. I dropped "passport ranked #6, citizenship in 5 years" from the JSON-LD description (unverifiable absolutes, hard rule #12).
+- **Antigua, Italy, Malaysia, St Kitts, Montenegro had no og/twitter tags at all.** I added og:type/site_name/locale/url/title/description and a twitter `summary` card, reusing each page's own title, meta and canonical. No new copy.
+- No og:image added: there is no real cover image yet. NZ still points at an Unsplash photo.
+- Parity 15/15 on all 6. **Undo:** revert the PR.
+
+**Indexation check:** I fetched all 27 keyword target URLs live. 26 return 200. The Malta CLP still 301s (#1524). Nothing new went live: PDP #484/#485/#486 and Brochures #448/#450 are still open, and the 2 explainers are still drafts.
+
+**Still blocked on Ray (unchanged):** the 11-28 list, plus merging PDP #484 → #485 → #486 → this, and Brochures #448 → #450 → #456.
+
+**Next:** the on-page queue is empty until Ray merges or decides. Next run: expand `goal-keywords.json` from real VN query data (the snapshot's `contains` matches show where the site does get impressions), or give the 9 brochures a real og:image.
+
 ## 2026-11-30 — Execution tick: 5 long brochure meta descriptions trimmed to ≤160 chars (Brochures PR #450)
 
 **De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-23 snapshot: 0/47 in top-3, 47 not ranking. I did not re-measure. **Nothing to defend.**
