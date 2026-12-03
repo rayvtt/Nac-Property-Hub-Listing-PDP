@@ -101,6 +101,25 @@ function containsContext(byQuery, normKw) {
   return { count, bestPos: bestPos === Infinity ? null : bestPos, impressions: imp };
 }
 
+// Discovery: the real queries the site already shows for that are NOT in the
+// tracked universe. The snapshot used to keep only the 47 tracked keywords, so
+// "expand goal-keywords.json from real VN query data" had nothing to read.
+// `topical` flags immigration-investment wording so brand/noise sorts below it.
+const TOPICAL_RE = /định cư|đầu tư|di trú|quốc tịch|hộ chiếu|thị thực|visa|thẻ xanh|thường trú|cư trú|golden|eb-?5|rbi|cbi|citizenship|residenc|passport|second|immigra|migration|bất động sản|property|nhà ở|căn hộ/;
+function discovery(byQuery, trackedNorms, limit = 150) {
+  const out = [];
+  for (const [q, rows] of byQuery) {
+    if (trackedNorms.has(q)) continue;
+    const impressions = rows.reduce((s, r) => s + r.impressions, 0);
+    if (!impressions) continue;
+    const clicks = rows.reduce((s, r) => s + r.clicks, 0);
+    const best = rows.reduce((a, b) => (b.position < a.position ? b : a));
+    out.push({ q, impressions, clicks, bestPos: round1(best.position), page: best.page, topical: TOPICAL_RE.test(q) });
+  }
+  out.sort((a, b) => (b.topical - a.topical) || (b.impressions - a.impressions) || (a.bestPos - b.bestPos));
+  return { totalQueries: byQuery.size, untracked: out.length, topical: out.filter((r) => r.topical).length, top: out.slice(0, limit) };
+}
+
 function domainOf(url) {
   if (!url) return 'none';
   if (url.includes('blog.nomadassetcollective.com')) return 'blog';
@@ -291,6 +310,8 @@ async function main() {
   const regrStr = regressions.length ? regressions.map((r) => `${r.kw} ${round1(r.prevPosition)}→${r.position == null ? 'gone' : round1(r.position)}`).join(' · ') : '—';
 
   const contentGaps = results.filter((r) => r.band === 'not-ranking' && !r.target_url).map((r) => r.kw);
+  const disc = discovery(cur, new Set(universe.map((k) => norm(k.kw))));
+  const discStr = disc.top.filter((r) => r.topical).slice(0, 8).map((r) => `${r.q} (#${r.bestPos}, ${r.impressions} impr)`).join(' · ') || '—';
   const quickWins = results.filter((r) => r.band === 'striking').map((r) => `${r.kw}(#${round1(r.position)})`);
 
   const snapshot = {
@@ -303,6 +324,7 @@ async function main() {
       impressions: r.impressions, clicks: r.clicks, url: r.rankingUrl,
       contains: { count: r.context.count, bestPos: round1(r.context.bestPos) },
     })),
+    discovery: disc,
   };
 
   // Write snapshot
@@ -335,6 +357,7 @@ async function main() {
     `- **Regressions**: ${regrStr}`,
     `- **Content gaps** (no page yet): ${contentGaps.length ? contentGaps.join(', ') : '—'}`,
     `- **Quick wins** (striking 4–10, one push to top-3): ${quickWins.length ? quickWins.join(', ') : '—'}`,
+    `- **Discovery** (${disc.totalQueries} GSC queries · ${disc.untracked} untracked with impressions · ${disc.topical} on-topic): ${discStr}`,
     ``,
   ].join('\n');
   if (!DRY) {
