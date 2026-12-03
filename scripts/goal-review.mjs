@@ -309,7 +309,9 @@ async function main() {
   const moversStr = gainers.length ? gainers.map((r) => `${r.kw} ${round1(r.prevPosition)}→${round1(r.position)}`).join(' · ') : '—';
   const regrStr = regressions.length ? regressions.map((r) => `${r.kw} ${round1(r.prevPosition)}→${r.position == null ? 'gone' : round1(r.position)}`).join(' · ') : '—';
 
-  const contentGaps = results.filter((r) => r.band === 'not-ranking' && !r.target_url).map((r) => r.kw);
+  // `hold` (string, the reason) parks a keyword: still measured, but never briefed as a gap.
+  const contentGaps = results.filter((r) => r.band === 'not-ranking' && !r.target_url && !r.hold).map((r) => r.kw);
+  const onHold = results.filter((r) => r.hold).map((r) => r.kw);
   const disc = discovery(cur, new Set(universe.map((k) => norm(k.kw))));
   const discStr = disc.top.filter((r) => r.topical).slice(0, 8).map((r) => `${r.q} (#${r.bestPos}, ${r.impressions} impr)`).join(' · ') || '—';
   const quickWins = results.filter((r) => r.band === 'striking').map((r) => `${r.kw}(#${round1(r.position)})`);
@@ -356,6 +358,7 @@ async function main() {
     `- **Gainers**: ${moversStr}`,
     `- **Regressions**: ${regrStr}`,
     `- **Content gaps** (no page yet): ${contentGaps.length ? contentGaps.join(', ') : '—'}`,
+    ...(onHold.length ? [`- **On hold** (measured, not briefed): ${onHold.join(', ')}`] : []),
     `- **Quick wins** (striking 4–10, one push to top-3): ${quickWins.length ? quickWins.join(', ') : '—'}`,
     `- **Discovery** (${disc.totalQueries} GSC queries · ${disc.untracked} untracked with impressions · ${disc.topical} on-topic): ${discStr}`,
     ``,

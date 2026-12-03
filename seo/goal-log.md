@@ -2,6 +2,22 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-03 — Execution tick: Canada gap scoped → keyword on hold; 4 live Canada articles still sell a closed visa (#1556)
+
+**De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-30 snapshot: 0/47 in top-3. I did not re-measure. **Nothing to defend.**
+
+**Scoped `đầu tư định cư canada` (the item queued on 11-27).** It is not a "no page" gap. The blog has 6 Canada articles, and Ray rejected the Canada pillar in September (SEO-1520, Not Approved / Archived). The bigger finding is that IRCC stopped taking new Start-Up Visa applications at 23:59 on 31/12/2025, and the Self-Employed route is paused ([IRCC notice, 19/12/2025](https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/immigration-measures-entrepreneurs.html)). Canada has no open investment route to anchor a page, so I did not draft one.
+- **Keyword on hold:** `goal-keywords.json` gives it a `hold` reason, and `goal-review.mjs` now leaves held keywords out of "Content gaps" and lists them on an "On hold" line. They are still measured, and the hold can be lifted when IRCC launches its entrepreneur pilot.
+- **Fact problem (hard rule #12), filed as 🚀 SEO Task #1556 (P1, needs Ray):** 4 live, indexed articles dated 03/05/2026 present the visa as an open 2026 route and never mention the closure: the SUV overview, the NZ AIP vs SUV comparison, the Toronto/Vancouver infographic and the case study. The task carries a dated VI+EN notice ready to paste in Notion. I did not edit any live post: editing in Notion re-publishes the post, so it is Ray's call. A 5th Site CMS row marked Posted ("So sánh các chương trình định cư Canada") returns 404.
+
+**Small fix:** a typo in the unpublished golden-visa explainer draft ("nứa" → "nữa").
+
+**Indexation check:** all 27 keyword target URLs fetched live. 26 return 200, are indexable and have one `<h1>`. The Malta CLP still 301s (#1524). Both explainer drafts (golden visa 11-26, second passport 11-27) are still Idea / Waiting to Review, so neither keyword has a `target_url` yet.
+
+**Still blocked on Ray:** #1556 (new), the 7 stacked open PRs (PDP #484 → #489 + this one; Brochures #448 → #456), review of the 2 explainer drafts, #1524 Malta redirect, the consolidation 301s + CPT noindex, and the EB-5 `[VERIFY]` items.
+
+**Next:** the only content gaps left are US (`eb-5`, `thẻ xanh mỹ`, `đầu tư định cư mỹ`), and they wait on the EB-5 verification. Next run: expand `goal-keywords.json` from the discovery queries once the 12-07 snapshot lands. Until then, run an on-page audit of the PDP targets.
+
 ## 2026-12-02 — Execution tick: the weekly rank job now saves real untracked VN queries (discovery)
 
 **De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-30 snapshot (GSC 11-02 → 11-29): 0/47 in top-3, 47 with no exact-query impressions. I did not re-measure. **Nothing to defend.**
