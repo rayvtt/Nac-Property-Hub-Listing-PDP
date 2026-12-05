@@ -2,6 +2,25 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-02 — Execution tick: the weekly rank job now saves real untracked VN queries (discovery)
+
+**De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-30 snapshot (GSC 11-02 → 11-29): 0/47 in top-3, 47 with no exact-query impressions. I did not re-measure. **Nothing to defend.**
+
+**Why this item:** the 12-01 plan was "expand `goal-keywords.json` from real VN query data". I couldn't do that, because the data isn't saved anywhere. `goal-review.mjs` pulls up to 25k query × page rows from GSC but writes only the 47 tracked keywords to the snapshot, and this session has no GSC credentials. Guessing new keywords would be filler, so I fixed the job instead.
+
+**Shipped (this PR):** `scripts/goal-review.mjs` now adds a `discovery` block to each snapshot:
+- GSC query total, plus the untracked queries that have impressions (top 150).
+- Each query has its best position, impressions, clicks and ranking page, plus a `topical` flag (immigration-investment wording: định cư / quốc tịch / visa / golden / eb-5 …). Topical queries sort first.
+- The weekly goal-log entry gets a **Discovery** line with the top 8 on-topic queries.
+- Measurement only: no Notion or keyword-file writes. I tested it offline on a fake GSC map and ran `node --check`. **Undo:** revert the PR.
+- First real data: the Monday 12-07 09:00 UTC cron, or sooner by pushing `.github/triggers/goal-review.json`. The next tick then promotes the real on-topic queries into `goal-keywords.json`, one canonical URL each.
+
+**Indexation check:** I fetched all 27 keyword target URLs live. 26 return 200. The Malta CLP still 301s (#1524). Nothing new went live.
+
+**Still blocked on Ray (unchanged):** the 11-28 list, plus merging PDP #484 → #485 → #486 → #488 and Brochures #448 → #450 → #456, and reviewing the 2 explainer drafts.
+
+**Next:** after the 12-07 snapshot, expand the keyword set from `discovery`. Until then: the 9 brochures still need a real og:image (from each brochure's own hero image, not Unsplash).
+
 ## 2026-11-30 — Goal review
 
 - **Tracked**: 47  ·  🥇 top-3: **0** (+0)  ·  🎯 striking: 0  ·  📄 page-2: 0  ·  🕳️ deep: 0  ·  ∅ not-ranking: 47
