@@ -2,6 +2,57 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-04 — Execution tick: homepage + Property Hub on-page re-audit; hub copy fix drafted (#1557)
+
+**De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-30 snapshot: 0/47 in top-3. I did not re-measure. **Nothing to defend.**
+
+**Why this item:** the 12-03 plan was "on-page audit of the PDP targets", but no keyword targets a PDP. The surfaces carrying the most head keywords, the homepage (3) and the Property Hub (6), were last audited on 09-25, before Homepage V2 went live. I re-audited both live.
+- **Homepage:** OK. The title has `đầu tư định cư`, the meta description has `đầu tư di trú` (the 09-25 fix survived V2), and there is one `<h1>`. The only gap is still the hero H1 (#1532, Ray's call). The "noindex" string in the HTML is JS that runs only in the `#sapxep` staff view, so it is not a problem.
+- **Property Hub:** `đầu tư quốc tịch` (P0) is in the title, meta and H1. But `đầu tư bất động sản định cư` (P1) and `định cư nước ngoài` (P2) appear **0 times** on the page, and `quốc tịch thứ hai` (P1) appears only in the meta description. `đầu tư định cư châu âu` (P0) is also absent, which is already #1542 (Europe pillar, waiting on Ray).
+
+**Drafted, not live:** NAC---Property-Hub branch `claude/affectionate-franklin-s2uuub`, commit `c8eb53d`, not merged, so WordPress is unchanged. It rewrites one line, the map intro under "Bản Đồ Danh Mục Đầu Tư": "Mỗi điểm là một thành phố có dự án NAC đã thẩm định cho đầu tư bất động sản định cư. Chạm vào để thấy vị trí của từng dự án." (EN: "Each mark is a city with a property NAC has vetted for residence or citizenship by investment. …"). 🚀 SEO Task **#1557** (New, P1) has the diff and two options for the other 2 keywords. **Undo:** delete the branch.
+
+**Indexation check:** I fetched all 27 keyword target URLs live. 26 return 200, are indexable and have one `<h1>`. The Malta CLP still 301s (#1524). Nothing new went live in the last 14 days.
+
+**Still blocked on Ray:** #1557 (new), #1556, #1542, #1532, #1524, the stacked open PRs (PDP #484 → #489 + the 12-02/12-03 branches; Brochures #448 → #456), review of the 2 explainer drafts, the consolidation 301s + CPT noindex, and the EB-5 `[VERIFY]` items.
+
+**Next:** after the 12-07 snapshot, promote on-topic `discovery` queries into `goal-keywords.json`. Until then, nothing new to draft without a decision from Ray.
+
+## 2026-12-03 — Execution tick: Canada gap scoped → keyword on hold; 4 live Canada articles still sell a closed visa (#1556)
+
+**De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-30 snapshot: 0/47 in top-3. I did not re-measure. **Nothing to defend.**
+
+**Scoped `đầu tư định cư canada` (the item queued on 11-27).** It is not a "no page" gap. The blog has 6 Canada articles, and Ray rejected the Canada pillar in September (SEO-1520, Not Approved / Archived). The bigger finding is that IRCC stopped taking new Start-Up Visa applications at 23:59 on 31/12/2025, and the Self-Employed route is paused ([IRCC notice, 19/12/2025](https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/immigration-measures-entrepreneurs.html)). Canada has no open investment route to anchor a page, so I did not draft one.
+- **Keyword on hold:** `goal-keywords.json` gives it a `hold` reason, and `goal-review.mjs` now leaves held keywords out of "Content gaps" and lists them on an "On hold" line. They are still measured, and the hold can be lifted when IRCC launches its entrepreneur pilot.
+- **Fact problem (hard rule #12), filed as 🚀 SEO Task #1556 (P1, needs Ray):** 4 live, indexed articles dated 03/05/2026 present the visa as an open 2026 route and never mention the closure: the SUV overview, the NZ AIP vs SUV comparison, the Toronto/Vancouver infographic and the case study. The task carries a dated VI+EN notice ready to paste in Notion. I did not edit any live post: editing in Notion re-publishes the post, so it is Ray's call. A 5th Site CMS row marked Posted ("So sánh các chương trình định cư Canada") returns 404.
+
+**Small fix:** a typo in the unpublished golden-visa explainer draft ("nứa" → "nữa").
+
+**Indexation check:** all 27 keyword target URLs fetched live. 26 return 200, are indexable and have one `<h1>`. The Malta CLP still 301s (#1524). Both explainer drafts (golden visa 11-26, second passport 11-27) are still Idea / Waiting to Review, so neither keyword has a `target_url` yet.
+
+**Still blocked on Ray:** #1556 (new), the 7 stacked open PRs (PDP #484 → #489 + this one; Brochures #448 → #456), review of the 2 explainer drafts, #1524 Malta redirect, the consolidation 301s + CPT noindex, and the EB-5 `[VERIFY]` items.
+
+**Next:** the only content gaps left are US (`eb-5`, `thẻ xanh mỹ`, `đầu tư định cư mỹ`), and they wait on the EB-5 verification. Next run: expand `goal-keywords.json` from the discovery queries once the 12-07 snapshot lands. Until then, run an on-page audit of the PDP targets.
+
+## 2026-12-02 — Execution tick: the weekly rank job now saves real untracked VN queries (discovery)
+
+**De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-30 snapshot (GSC 11-02 → 11-29): 0/47 in top-3, 47 with no exact-query impressions. I did not re-measure. **Nothing to defend.**
+
+**Why this item:** the 12-01 plan was "expand `goal-keywords.json` from real VN query data". I couldn't do that, because the data isn't saved anywhere. `goal-review.mjs` pulls up to 25k query × page rows from GSC but writes only the 47 tracked keywords to the snapshot, and this session has no GSC credentials. Guessing new keywords would be filler, so I fixed the job instead.
+
+**Shipped (this PR):** `scripts/goal-review.mjs` now adds a `discovery` block to each snapshot:
+- GSC query total, plus the untracked queries that have impressions (top 150).
+- Each query has its best position, impressions, clicks and ranking page, plus a `topical` flag (immigration-investment wording: định cư / quốc tịch / visa / golden / eb-5 …). Topical queries sort first.
+- The weekly goal-log entry gets a **Discovery** line with the top 8 on-topic queries.
+- Measurement only: no Notion or keyword-file writes. I tested it offline on a fake GSC map and ran `node --check`. **Undo:** revert the PR.
+- First real data: the Monday 12-07 09:00 UTC cron, or sooner by pushing `.github/triggers/goal-review.json`. The next tick then promotes the real on-topic queries into `goal-keywords.json`, one canonical URL each.
+
+**Indexation check:** I fetched all 27 keyword target URLs live. 26 return 200. The Malta CLP still 301s (#1524). Nothing new went live.
+
+**Still blocked on Ray (unchanged):** the 11-28 list, plus merging PDP #484 → #485 → #486 → #488 and Brochures #448 → #450 → #456, and reviewing the 2 explainer drafts.
+
+**Next:** after the 12-07 snapshot, expand the keyword set from `discovery`. Until then: the 9 brochures still need a real og:image (from each brochure's own hero image, not Unsplash).
+
 ## 2026-11-30 — Goal review
 
 - **Tracked**: 47  ·  🥇 top-3: **0** (+0)  ·  🎯 striking: 0  ·  📄 page-2: 0  ·  🕳️ deep: 0  ·  ∅ not-ranking: 47
