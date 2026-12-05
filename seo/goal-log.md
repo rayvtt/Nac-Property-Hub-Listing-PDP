@@ -2,6 +2,25 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-05 — Execution tick: 15 brochures get a social preview image (og:image)
+
+**De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-30 snapshot: 0/47 in top-3. I did not re-measure. **Nothing to defend.**
+
+**Why this item:** it was queued on 12-02 ("the 9 brochures still need a real og:image"), and it needs no decision from Ray. A live check found the gap was bigger: 14 of the 18 live brochure pages carry **no `og:image` at all**, so a share on Facebook, Zalo or LinkedIn shows no picture. NZ, Malta and Spain used a stock Unsplash image. Thailand and the overview page already had their own.
+
+**Drafted, not live:** NAC-Program-Brochures branch `claude/dreamy-volta-2s2tbv`, commit `ab1193e6`, stacked on the open PR #456 (→ #450 → #448), not merged, so WordPress is unchanged.
+- 15 brochures now have `og:image` (+ width, height, alt), `twitter:image` and `twitter:card = summary_large_image`.
+- Each uses the brochure's own image: the NAC-hosted country card from the overview page when it is landscape (Cyprus, UAE, Panama, Montenegro, St Kitts, NZ), otherwise the page's hero image cropped to 1200×630 (Australia, Greece, Italy, Malaysia, Portugal, Turkey, UK; Antigua's hero is a third-party photo). Most heroes are Unsplash, so "not Unsplash" was only possible where NAC hosts a landscape card. London, Malta and Barcelona cards are portrait and would crop badly.
+- Every image URL returned 200 and its size was checked. Parity check: all brochures still 15/15. Zero backslashes added. **Undo:** delete the branch.
+
+**Found, needs Ray:** the **Nauru brochure's hero shows the Antigua photo** (same `glamofnyc.com` "Antigua Shirley View" URL as the Antigua page). Its og:image uses Nauru's own listing photo instead. The hero itself is a design call, so I left it.
+
+**Indexation check:** I fetched all 27 keyword target URLs live. 26 return 200, are indexable and have one `<h1>`. The Malta CLP still 301s (#1524). Nothing new went live in the last 14 days.
+
+**Still blocked on Ray:** merging the brochure stack (#448 → #450 → #456 → this branch) and the PDP stack, #1557, #1556, #1542, #1532, #1524, review of the 2 explainer drafts, the consolidation 301s + CPT noindex, and the EB-5 `[VERIFY]` items.
+
+**Next:** after the 12-07 snapshot, promote on-topic `discovery` queries into `goal-keywords.json`.
+
 ## 2026-12-04 — Execution tick: homepage + Property Hub on-page re-audit; hub copy fix drafted (#1557)
 
 **De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-30 snapshot: 0/47 in top-3. I did not re-measure. **Nothing to defend.**
