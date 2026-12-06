@@ -2,6 +2,20 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-06 — Execution tick: hub header wordmark leaves the heading outline (Hub PR #369); de-dup gap found
+
+**De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-30 snapshot: 0/47 in top-3. I did not re-measure. **Nothing to defend.**
+
+**De-dup gap (process):** my first de-dup read `main` and the open PRs. The 12-04 and 12-05 logs live only on unmerged branches with no PR (`claude/serene-fermat-s2uuub`, `claude/serene-fermat-2s2tbv`). I missed them and re-audited the homepage and hub, which 12-04 had already done (#1557, #1532). The re-audit matches 12-04. This entry is stacked on the 12-05 branch so the chain stays in one place. Future runs should check the newest `claude/serene-fermat-*` branch, not only `main` and open PRs.
+
+**One new finding, fixed as a draft:** the hub header's "NAC" wordmark was an `<h2>`, the first H2 in the page outline, ahead of every real section. NAC---Property-Hub **PR #369** (branch `claude/affectionate-franklin-u6ibmq`, commit `34364ef`) makes it a `<div>` with the same class and inline style. The computed style and box are identical at 1440px and 402px, and no CSS rule targets it as an `h2`. **Not merged**, because merging syncs to WP. It touches a different line from the #1557 branch, so both can merge. **Undo:** close the PR.
+
+**Indexation check:** nothing went live in the last 14 days. Homepage and hub both return 200, are indexable, have one `<h1>` and a self-canonical.
+
+**Still blocked on Ray:** Hub PR #369 (new), #1557, #1556, #1542, #1532, #1524, the PDP stack (#484 → #490 + the 12-04/12-05/12-06 branches), the brochure stack (#448 → #456 + the 12-05 og:image branch), review of the 2 explainer drafts, the consolidation 301s + CPT noindex, and the EB-5 `[VERIFY]` items.
+
+**Next:** Monday 12-07 snapshot → promote the on-topic `discovery` queries into `goal-keywords.json`, one canonical each.
+
 ## 2026-12-05 — Execution tick: 15 brochures get a social preview image (og:image)
 
 **De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-30 snapshot: 0/47 in top-3. I did not re-measure. **Nothing to defend.**
