@@ -2,6 +2,28 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-07 — Execution tick: Residence Index head tags drafted; discovery plan is blocked on PR #489; 44 stale og:image tasks triaged
+
+**De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. I checked `main`, the open PRs and the newest `claude/serene-fermat-*` branches. Rank data is the 11-30 snapshot: 0/47 in top-3. I did not re-measure. **Nothing to defend.**
+
+**The plan for today can't run, and won't run on its own (needs Ray):** the last four ticks planned "after the 12-07 snapshot, promote the `discovery` queries". But the `discovery` code is in **PDP PR #489, which is not merged**, and the Monday rank job runs from `main`. So today's 09:00 UTC snapshot will have no discovery block, and neither will next week's. Merging #489 (it is stacked: #484 → #485 → #486 → #488 → #489) before 09:00 UTC today puts real untracked VN queries in today's snapshot. Otherwise the keyword expansion waits.
+
+**Drafted, not live:** the NAC Residence Index page (`/nac-residence-index/`, WP 1800) served only a `<title>` ("… 2025"). It had no meta description, canonical or og tags. Two old tasks (#98, #854) are marked Applied for the description, but it is not on the live page. NAC-Program-Brochures branch `claude/dreamy-volta-3zi92v`, commit `4dec1385`, off `main` (independent of the #448 stack), not merged:
+- Title: "So Sánh 21 Chương Trình Định Cư Quốc Tế | Chỉ Số NAC". I dropped the year rather than change it to 2026, because the page's own data says "Cập nhật 2025". Re-dating it is Ray's call once the data is re-checked.
+- Meta description reuses the hero copy (151 chars). Canonical, og:title/description/url/type/locale and twitter:card were added. No og:image, because there is no 21-programme card (the overview card says 16).
+- No goal keyword targets this page, so the title stays off `chương trình đầu tư định cư` (that one belongs to `/brochures/`). Zero backslashes added. **Undo:** delete the branch. New 🚀 SEO Task (P2, Tool/Meta).
+
+**Queue triage (44 "Missing og:image" tasks, open since May):** each URL was checked live.
+- `/en/home/` now 301s to the homepage, so the task is closed (Rejected).
+- 6 `/blocks/` URLs are **Flatsome UX Blocks: empty 200 pages, indexable and listed in `blocks-sitemap.xml`.** That is new. It is not in the consolidation plan, which covers residence / citizenship / compare only. Filed as a new task for Ray's WP admin (Rank Math → Blocks → noindex + exclude from the sitemap, on the same screen as the CPT noindex step). The 6 og:image rows are closed as superseded.
+- 16 brochure rows are covered by the 12-05 og:image branch (#1558). 15 `/compares/` and 6 region-taxonomy rows wait on the CPT noindex, because an og:image on a page that is about to be noindexed is wasted. `/blog-tintuc/` and `/tu-van-nhanh/` are still real gaps.
+
+**Indexation check:** nothing went live in the last 14 days. The 44 triaged URLs were fetched live and none returned an error.
+
+**Still blocked on Ray:** **#489 merge for the discovery data (time-sensitive today)**, the rest of the PDP stack, Hub #369/#1557/#1556/#1542/#1532/#1524, the brochure stack + 12-05 og:image branch + today's index branch, the UX Blocks noindex (new), the 2 explainer drafts, the consolidation 301s + CPT noindex, and the EB-5 `[VERIFY]` items.
+
+**Next:** if #489 is merged, promote the on-topic discovery queries from the 12-07 snapshot. If not, give `/tu-van-nhanh/` the same head-tag pass (`nac-quiz-tu-van.html`, same repo).
+
 ## 2026-12-06 — Execution tick: hub header wordmark leaves the heading outline (Hub PR #369); de-dup gap found
 
 **De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-30 snapshot: 0/47 in top-3. I did not re-measure. **Nothing to defend.**
