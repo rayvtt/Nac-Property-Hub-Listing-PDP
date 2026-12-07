@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-11-30T22:07:04.183Z",
+  "updatedAt": "2026-12-07T22:36:47.409Z",
   "property": "https://nomadassetcollective.com/,https://blog.nomadassetcollective.com/",
   "ok": true,
   "tokenHealth": "ok",
   "error": null,
   "latest": {
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "tracked": 47,
     "top3": 0,
     "striking": 0,
     "page2": 0,
-    "deep": 0,
-    "notRanking": 47,
-    "avgPosition": null
+    "deep": 1,
+    "notRanking": 46,
+    "avgPosition": 22.5
   },
   "history": [
     {
@@ -174,6 +174,16 @@
       "deep": 0,
       "notRanking": 47,
       "avgPosition": null
+    },
+    {
+      "date": "2026-12-07",
+      "tracked": 47,
+      "top3": 0,
+      "striking": 0,
+      "page2": 0,
+      "deep": 1,
+      "notRanking": 46,
+      "avgPosition": 22.5
     }
   ]
 }
