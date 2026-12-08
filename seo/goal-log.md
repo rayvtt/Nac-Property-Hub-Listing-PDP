@@ -2,6 +2,22 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-08 — Execution tick: first ranking keyword found; false MM2H claim fixed on the Malaysia country page
+
+**De-dup first:** no execution tick since 11-27, and no SEO commit, goal-log entry or SEO task today before this run. Rank data is the 12-07 snapshot (window 11-09 → 12-06): 0/47 in top-3. I did not re-measure. **Nothing to defend.**
+
+**New signal:** `định cư malaysia` is the first tracked keyword with any position: 22.5 (2 impressions). Google ranks a blog case study (*Gia đình doanh nhân Hà Nội và 8 tháng chinh phục MM2H*), not the keyword's target, the Malaysia CLP. The CLP itself is in good shape: 200, indexable, one H1, the phrase in title, meta and H1.
+
+**Shipped:**
+- **Fixed a false fact on the Malaysia CLP (the keyword's target page).** The H1 and the first hero chip said "định cư MM2H 10 năm" / "10-year MM2H residency". The official site (mm2h.gov.my, category pages, read 12-08) gives a 5-year pass for Silver, 15 for Gold and 20 for Platinum. 10 years is how long the property cannot be sold, and the pass length only for the Forest City SEZ, which none of the 6 KL listings are in. NAC's own MM2H brochure already says "5–20 năm". I edited the source, the Malaysia row's page body in 🌍 Country Listings: tagline "định cư MM2H 5–20 năm" / "MM2H residency of 5–20 years", chip "🛂 MM2H 5–20 năm | 🛂 MM2H 5–20-year visa". The CLP sync carries it to `country/my.html` and WP. No other page repeats the claim (checked all 6 Malaysia PDPs and the brochure). **Undo:** put "10 năm" / "10-year" back in that Notion page.
+- **Filed SEO task (P1, Internal Links):** the case study has no link to the CLP, the MM2H brochure or any KL listing. Its only Malaysia link goes to mm2h.gov.my. The proposed fix adds 2 contextual links in the Site CMS article. I did not edit it, because that changes a live article and a re-push needs cockpit access. https://app.notion.com/p/43048ec25e868166b813e7e6e54bf8a9
+
+**Indexation check:** 27 keyword target URLs fetched live. 26 return 200, are indexable and have one `<h1>`. The Malta CLP still 301s to the Malaysia CLP (#1524).
+
+**Still blocked on Ray (unchanged):** #1524, #1535, #1521, #1537–#1542, #1544–#1547, #1536, cockpit access for blog re-pushes (#1534, #1461, #1527), EB-5 `[VERIFY]` items, review of the 2 explainer drafts (11-26 golden visa, 11-27 second passport) and the canonical choice for `hộ chiếu thứ hai`, and the 10 under-threshold "(Golden Visa)" listing names.
+
+**Next:** confirm the CLP sync shipped the MM2H fix live. Then scope `đầu tư định cư canada` (check what exists first).
+
 ## 2026-12-07 — Goal review
 
 - **Tracked**: 47  ·  🥇 top-3: **0** (+0)  ·  🎯 striking: 0  ·  📄 page-2: 0  ·  🕳️ deep: 1  ·  ∅ not-ranking: 46
