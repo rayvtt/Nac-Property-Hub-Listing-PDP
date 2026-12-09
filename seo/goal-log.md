@@ -2,6 +2,30 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-09 — Execution tick: the Canada gap is already written (and archived); 2 live posts still sell a closed Canada visa
+
+**De-dup first:** no SEO commit, goal-log entry or SEO task today before this run. Rank data is still the 12-07 snapshot (0/47 in top-3, only `định cư malaysia` ranked at 22.5). I did not re-measure. **Nothing to defend.**
+
+**12-08 follow-up confirmed:** the MM2H fix is live. `country/my.html` on main and the live WP Malaysia CLP both say "MM2H 5–20 năm" / "5–20-year". "10 năm" no longer appears.
+
+**Scoped `đầu tư định cư canada` (P2, queued 12-08). I did not draft anything, because the article already exists:** *Đầu tư định cư Canada 2026: Start-up Visa, PNP và sự thật về chương trình đầu tư liên bang* (Site CMS, 4,824 words, VI + EN). Its status is **Archived / Not Approved**, and it still has open `[VERIFY]` items. A second draft would duplicate an article Ray already turned down, so the keyword needs his decision (see below).
+
+**Found while scoping (filed 🚀 SEO Tasks P1, New):** IRCC's Start-up Visa page (read 12-09, page dated 2026-07-21) marks the programme **Paused**: "closed to all other applications". The only files still processed are those with a valid 2025 commitment certificate, submitted by 30 June 2026. Two live NAC Times posts still present SUV as a 2026 route anyone can use, with no closure notice:
+- *New Zealand Active Investor Plus vs Canada Start-Up Visa 2026* (last updated 10-09). It lists CAD 75k–200k, 10% ownership and 12–30 months processing.
+- *Bất Động Sản Toronto & Vancouver 2026 … Cho Nhà Đầu Tư Start-Up Visa*.
+
+The task includes a dated VI + EN notice ready to paste. I did not edit either post: they are live articles, and a re-push needs the cockpit. Task: https://app.notion.com/p/43148ec25e868179970ce46bdb5fff17
+
+**Indexation check:** I fetched the 27 keyword target URLs live. 26 return 200, are indexable and have one `<h1>`. The Malta CLP still 301s (#1524).
+
+**Needs Ray:**
+1. Fix or unpublish the 2 SUV posts.
+2. For `đầu tư định cư canada`: either approve the archived explainer once its `[VERIFY]` items are cleared and make it the target, or drop the keyword, since NAC does not advise on Canada.
+
+Everything listed as blocked on 12-08 is unchanged.
+
+**Next:** the open US gaps (`eb-5`, `thẻ xanh mỹ`, `đầu tư định cư mỹ`). An EB-5 article is already live (linked from the Canada draft), so next run: check whether it can be mapped as the target before anything is drafted.
+
 ## 2026-12-08 — Execution tick: first ranking keyword found; false MM2H claim fixed on the Malaysia country page
 
 **De-dup first:** no execution tick since 11-27, and no SEO commit, goal-log entry or SEO task today before this run. Rank data is the 12-07 snapshot (window 11-09 → 12-06): 0/47 in top-3. I did not re-measure. **Nothing to defend.**
