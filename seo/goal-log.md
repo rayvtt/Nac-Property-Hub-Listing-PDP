@@ -2,6 +2,24 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-10 — Execution tick: no EB-5 page exists (12-09 note corrected); live cost article quotes EB-5 fees that changed on 30/11
+
+**De-dup first:** no SEO commit, goal-log entry or SEO task today before this run. Rank data is still the 12-07 snapshot (0/47 in top-3, `định cư malaysia` at 22.5). I did not re-measure. **Nothing to defend.**
+
+**Correction to 12-09:** "an EB-5 article is already live" was wrong. The 09-12 bilingual draft (SEO-1516) no longer exists: Notion returns object_not_found, no Site CMS row has EB-5 / Thẻ xanh / định cư Mỹ in its title, the campaign file is not on the default branch, and its proposed URL returns 404. WP search finds no EB-5 post. So the US cluster (`eb-5`, `thẻ xanh mỹ`, `đầu tư định cư mỹ`) has no page and no draft. I did not re-draft: the draft was removed and its Canada sibling was Not Approved, which reads as "no US/Canada explainers". SEO-1516 notes updated with this.
+
+**Found while scoping (filed 🚀 SEO Tasks P1, New):** USCIS raised the EB-5 fees on 30/11/2026. Final rule 91 FR 61940 (8 CFR 106.2(d), read from the govinfo PDF): I-526E $7,850 (includes the $75 technology fee), Integrity Fund $1,100, I-829 $5,000. The investment amounts ($800k TEA / $1.05M) are unchanged. The live article *Đầu tư định cư cần bao nhiêu tiền? Bảng chi phí các chương trình 2026* still shows I-526E $3,675 + $1,000 and I-829 $3,750 in both the VI and EN tables. The task includes exact VI + EN replacement strings. I did not edit it, because it is a live article. Task: https://app.notion.com/p/43248ec25e868116b089ff154d6b79fa
+
+**Indexation check:** 27 keyword target URLs fetched live. 26 return 200, are indexable and have one `<h1>`. The Malta CLP still 301s (#1524).
+
+**Needs Ray:**
+1. Paste the EB-5 fee fix into the cost article (2 table cells).
+2. US + Canada keywords: re-draft a US pillar (with the new fees) and re-open the Canada explainer, or drop the 4 keywords from `goal-keywords.json`. Until you decide, they stay as gaps and future ticks skip them.
+
+Everything listed as blocked on 12-08 / 12-09 is unchanged.
+
+**Next:** with the US/Canada gaps parked, every content gap is drafted or waiting on Ray. Next run: an on-page audit of the 26 live targets (title / meta / H1 contain the keyword), starting with the Malaysia CLP, since `định cư malaysia` is the only keyword ranking.
+
 ## 2026-12-09 — Execution tick: the Canada gap is already written (and archived); 2 live posts still sell a closed Canada visa
 
 **De-dup first:** no SEO commit, goal-log entry or SEO task today before this run. Rank data is still the 12-07 snapshot (0/47 in top-3, only `định cư malaysia` ranked at 22.5). I did not re-measure. **Nothing to defend.**
