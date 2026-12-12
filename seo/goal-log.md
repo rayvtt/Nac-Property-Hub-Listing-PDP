@@ -2,6 +2,27 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-11 — Execution tick: on-page audit of all keyword targets; 6 brochure titles rewritten keyword-first (Brochures PR #467, awaiting merge)
+
+**De-dup first:** no SEO commit, goal-log entry or SEO task today before this run. Rank data is still the 12-07 snapshot (0/47 in top-3, `định cư malaysia` at 22.5). I did not re-measure. **Nothing to defend.**
+
+**Audit (the item queued on 12-10):** fetched all 40 mapped target URLs live and checked whether the exact keyword is in title / meta description / H1. Result: the 12 CLPs carry their main keyword in all three (Malaysia included); the Malta CLP still 301s (#1524). The misses were already filed except one group: the homepage H1 (#1532), the Hub's 6 mapped keywords (#1557, #1542 for `đầu tư định cư châu âu`), the Portugal post (#1555). The new group: 6 brochures whose meta descriptions open with the keyword (PR #430, 11-17) but whose `<title>` did not, and 5 of them were already flagged "title too long".
+
+**Shipped (pending merge): NAC-Program-Brochures PR #467** — titles rewritten keyword-first, 54–61 chars, Title Case with lowercase "và" (VI bank R15):
+- Malaysia → "MM2H Là Gì? Malaysia My Second Home 2026" (`mm2h là gì`)
+- New Zealand → "Đầu Tư Định Cư New Zealand: Golden Visa 2026" (was 97 chars; `setLang` VI title synced)
+- Montenegro → "Định Cư Montenegro Qua Bất Động Sản (RBI)"
+- St Kitts → "Quốc Tịch St Kitts và Nevis Qua Đầu Tư (CBI)"
+- Antigua → "Quốc Tịch Antigua & Barbuda Qua Đầu Tư (CBI)"
+- Italy → "Định Cư Ý Qua Visa Đầu Tư — Cư Trú EU"
+All end "| NAC Consulting". No programme figures added. Parity 15/15 on all 6. The squash-merge was blocked by the session's permission check, so the PR is open for Ray; merge → wp-sync → live in ~30 s. SEO Tasks #1290 #1293 #1295 #1307 #1310 carry the PR link (flip to Applied once live). **Undo:** close the PR.
+
+**Indexation check:** 39 of 40 target URLs return 200, indexable, one `<h1>`; Malta CLP still 301s (#1524). Nothing new shipped live in the last 14 days besides the 12-08 MM2H fix, which is still live.
+
+**Needs Ray:** merge PR #467. Everything listed on 12-08 → 12-10 is unchanged (EB-5 fee fix #1564, SUV notice, US/Canada keyword call, #1524 …).
+
+**Next:** after #467 is live, confirm the 6 titles and flip the tasks. Then the remaining title misses that are word-order only (`golden visa new zealand`, `friendly nations visa panama`) stay as they are; next real item is `đầu tư định cư giá rẻ` (mapped to the cost article, appears nowhere on it) — decide whether to remap or drop.
+
 ## 2026-12-10 — Execution tick: no EB-5 page exists (12-09 note corrected); live cost article quotes EB-5 fees that changed on 30/11
 
 **De-dup first:** no SEO commit, goal-log entry or SEO task today before this run. Rank data is still the 12-07 snapshot (0/47 in top-3, `định cư malaysia` at 22.5). I did not re-measure. **Nothing to defend.**
