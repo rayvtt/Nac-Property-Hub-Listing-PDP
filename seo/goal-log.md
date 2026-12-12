@@ -2,6 +2,26 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-12 — Execution tick: `đầu tư định cư giá rẻ` stays mapped (12-11 note corrected); the cost article contradicts NAC's own Panama article
+
+**De-dup first:** no SEO commit, goal-log entry or SEO task today before this run. Rank data is still the 12-07 snapshot (0/47 in top-3, `định cư malaysia` at 22.5). I did not re-measure. **Nothing to defend.** Brochures PR #467 (6 keyword-first titles) is still open, so there was nothing new to confirm live.
+
+**Scoped `đầu tư định cư giá rẻ` (the item queued on 12-11).** Correction to 12-11: the phrase is on the cost article. It opens §3 ("Với nhà đầu tư đang tìm "đầu tư định cư giá rẻ"…"), and the FAQ answers "Chương trình đầu tư định cư rẻ nhất hiện nay là gì?". The mapping stays, and no second page is needed. The only gap is that the phrase is in no heading. I added a one-line H2 rewrite as an optional item on the task below.
+
+**Found while scoping (filed 🚀 SEO Tasks P1, New):** the cost article says in 3 places (table, §4 "cái bẫy thời điểm", FAQ) that Panama moved the Qualified Investor property threshold to a flat 500,000 USD "from 15/10/2026". It also tells readers that Pullman (320k) and Santa Maria (300k) fall in the affected zone. NAC's own article of 07/12 (*Thẻ Cư Trú Panama Từ 300.000 USD … Sau Nghị Định 17*) says Decree 17 (signed 8/9/2026) keeps 300k for a first sale from the developer and sets 500k only for resale. Secondary reporting (LexLatin: Gaceta Oficial No. 30613, 16/9/2026; Immigrant Invest) agrees on the new-vs-resale split. I could not read the amounts from the primary text, because gacetaoficial.gob.pa blocks automated fetches. The task says to confirm them in a browser before pasting, and it includes VI + EN replacement text for all 3 spots. I did not edit the article: it is live, and a re-push needs the cockpit. Task: https://app.notion.com/p/43448ec25e868113bf62c8a9524685c7
+
+This is the third fact problem found on this one page, which targets 3 money keywords (#1564 EB-5 fees, now Panama). It is worth a full fact pass before it is re-pushed.
+
+**Indexation check:** 27 keyword target URLs fetched live. 26 return 200, are indexable and have one `<h1>`. The Malta CLP still 301s (#1524).
+
+**Needs Ray:**
+1. Confirm the Decree 17 amounts, then paste the Panama fix and the EB-5 fee fix (#1564) into the cost article and Re-push once.
+2. Merge Brochures PR #467.
+
+Everything else listed as blocked on 12-08 → 12-11 is unchanged (SUV notice, US/Canada keyword call, #1524 …).
+
+**Next:** once the cost article is re-pushed, check the live table. Otherwise, the next on-page item is the word-order title misses (`golden visa new zealand`, `friendly nations visa panama`), or new keywords for `goal-keywords.json` from the 12-14 snapshot's unmapped queries.
+
 ## 2026-12-11 — Execution tick: on-page audit of all keyword targets; 6 brochure titles rewritten keyword-first (Brochures PR #467, awaiting merge)
 
 **De-dup first:** no SEO commit, goal-log entry or SEO task today before this run. Rank data is still the 12-07 snapshot (0/47 in top-3, `định cư malaysia` at 22.5). I did not re-measure. **Nothing to defend.**
