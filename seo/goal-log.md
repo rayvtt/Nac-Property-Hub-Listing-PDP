@@ -2,6 +2,28 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-13 — Execution tick: NAC Residence Index head tags (#1182, #1560) re-shipped as Brochures PR #470
+
+**De-dup first:** no SEO commit, goal-log entry or SEO task edit today before this run. The 12-11 tick's log is in PDP PR #494 (open). The 12-12 run left no goal-log entry; per its agent report, it kept `đầu tư định cư giá rẻ` mapped to the cost article and filed #1565 (Panama threshold). Rank data is still the 12-07 snapshot (0/47 in top-3, `định cư malaysia` at 22.5). The next snapshot is due 12-14. I did not re-measure. **Nothing to defend.**
+
+**Checked, still open:** the cost article was not re-pushed. It still shows the old EB-5 fees (I-526E 3.675, I-829 3.750; #1564) and the flat Panama 500k (#1565), and it is still dated 10-09. Brochures PR #467 (6 keyword-first titles) is still open, and the live Malaysia/NZ titles are the old ones.
+
+**Shipped (pending merge): NAC-Program-Brochures PR #470.** This is the one auto-applicable task left. The live `/nac-residence-index/` had no meta description, canonical or og/twitter tags, and its title said 2025. A 12-07 run drafted the text tags (commit `4dec1385`), but that commit never got a PR, so Ray never saw it. #470 replaces it:
+- **Title:** "Chỉ Số Chương Trình Định Cư NAC — So Sánh 21 Chương Trình Đầu Tư" (64 chars). I dropped the year rather than changing it, because the page's data is still stamped 2025.
+- **Description:** 156 chars, using only facts already on the page (21 programmes, 12 criteria).
+- Self-canonical, plus og/twitter tags (summary card). og:image is the OTG passport icon that the Property Hub already uses (returns 200).
+- Head-only change, no new backslashes.
+
+The squash-merge was blocked by the session's permission check. **Undo:** close the PR.
+
+**Side finding:** `/og/nac-brochures-overview-2026.jpg` (og:image of `/brochures/`) and `/og/thailand-ltr-visa-2026.jpg` both return 404, so 2 pages share with no preview image. #1558 already covers this.
+
+**Indexation check:** 27 keyword target URLs fetched live. 26 return 200, are indexable and have one `<h1>`. The Malta CLP still 301s (#1524). Nothing new went live in the last 14 days apart from the 12-08 MM2H fix, which is still live.
+
+**Needs Ray:** merge Brochures PR #470 and PR #467, plus PDP PR #494 (12-11 log). Paste the cost-article fixes (#1564 EB-5 fees, #1565 Panama). Everything else listed on 12-08 → 12-11 is unchanged.
+
+**Next:** 12-14 rank snapshot → defend anything new in the top 10 and expand `goal-keywords.json` from untracked GSC queries.
+
 ## 2026-12-10 — Execution tick: no EB-5 page exists (12-09 note corrected); live cost article quotes EB-5 fees that changed on 30/11
 
 **De-dup first:** no SEO commit, goal-log entry or SEO task today before this run. Rank data is still the 12-07 snapshot (0/47 in top-3, `định cư malaysia` at 22.5). I did not re-measure. **Nothing to defend.**
