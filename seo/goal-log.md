@@ -2,6 +2,22 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-14 — Execution tick: blog sitemap still frozen at 15/10; 45 new VI articles are in no sitemap (#1535 raised to P0)
+
+**De-dup first:** no SEO commit, goal-log entry or SEO task edit today before this run. The 12-11 and 12-13 logs are in PDP PRs #494 and #495, both still open. Rank data is still the 12-07 snapshot (0/47 in top-3, `định cư malaysia` at 22.5). The 12-14 snapshot runs at 09:00 UTC (`goal-review.yml`), after this tick, so I did not re-measure. **Nothing to defend.**
+
+**Queue:** I found no self-serve item. Every open P0/P1 task is waiting on Ray: a merge (Brochures #467, #470), a live-article paste (#1564, #1565, #1563, #1562), a WP admin change (#1524, #1537, #1538, #1539), or a scope decision (#1542 vs #1518, #1540 Nauru, US/Canada). So I ran an indexation audit instead of manufacturing a draft.
+
+**Finding (escalated, SEO #1535 → P0):** the blog's `/post-sitemap.xml` is still the 15/10 file: 153 URLs, newest lastmod 2026-10-15T06:34. A cache-busting query gives the same file, and LiteSpeed serves it `no-cache`, so the stale copy is Rank Math's own sitemap cache. WP REST lists 50 posts published since 15/10. **45 of them are in no sitemap** (I checked the post, page, category, khu-vuc, nhan-tam-trang and en sitemaps). On 11-13 the gap was 22, and it grows by one a day. The missing posts I sampled return 200, are index/follow and self-canonical, so Google can only find them through internal links (see #1544: few posts link to each other). The 153 listed URLs use the current `/<category>/<slug>/` permalinks and return 200. The file is stale, not wrong. `en-sitemap.xml` (our snippet) is current to 12-14.
+
+**Fix (Ray's call, about 10 seconds):** WP admin on the blog > Rank Math > Sitemap Settings > Save Changes. Or say go and I append a line to `.github/triggers/blog-sitemap-fix.txt` on the nac-marketing-omnichannel default branch, which toggles the sitemap module off and on. Either way, `/post-sitemap.xml` should then list about 200 URLs. If it freezes again, the Worker's REST publish isn't invalidating the cache, and the publisher needs a post-publish flush.
+
+**Indexation check:** 27 keyword target URLs fetched live. 26 return 200, are indexable and have one `<h1>`. The Malta CLP still 301s (#1524). Nothing else went live in the last 14 days.
+
+**Needs Ray:** the sitemap save above (highest leverage today), then the merges and pastes listed on 12-13.
+
+**Next:** read the 12-14 snapshot. Defend anything new in the top 10, and log the weekly review.
+
 ## 2026-12-10 — Execution tick: no EB-5 page exists (12-09 note corrected); live cost article quotes EB-5 fees that changed on 30/11
 
 **De-dup first:** no SEO commit, goal-log entry or SEO task today before this run. Rank data is still the 12-07 snapshot (0/47 in top-3, `định cư malaysia` at 22.5). I did not re-measure. **Nothing to defend.**
