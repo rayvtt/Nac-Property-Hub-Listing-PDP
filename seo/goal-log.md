@@ -2,6 +2,22 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-15 — Execution tick: weekly snapshot re-run (the 12-14 cron never fired); still 0/47, Search Console sees only 91 queries
+
+**De-dup first:** no SEO commit, goal-log entry or SEO task edit today before this run. The 12-11, 12-13 and 12-14 logs are in PDP PRs #494, #495 and #496, all still open, so they are not on main.
+
+**Snapshot:** the weekly `goal-review.yml` cron (Mon 09:00 UTC) did not run on 12-14. GitHub dropped it: no run is listed. I dispatched it by hand at 06:06 UTC and it passed. `seo/rank-snapshots/2026-12-15.json` covers 11-17 → 12-14. Result: 0/47 in top-3, unchanged. `định cư malaysia` is still the only ranked keyword (22.5). **Nothing to defend.**
+
+**What the data says:** across both properties, Search Console returned only **91 distinct queries** for the 28 days (42 in the window before). That is a discovery problem, not a ranking problem: 46 of 47 tracked keywords have zero impressions. It fits the frozen blog sitemap (#1535, P0): 45 VI articles published since 15/10 are in no sitemap, and the file still lists 153 URLs today (checked 12-15).
+
+**Queue:** no self-serve item. Every open task is waiting on Ray (same list as 12-13/12-14). Brochures PRs #467 and #470 are still open. I did not draft filler.
+
+**Indexation check:** 27 keyword target URLs fetched live. 26 return 200, are indexable and have one `<h1>`. The Malta CLP still 301s (#1524). Nothing new shipped in the last 14 days.
+
+**Needs Ray:** (1) the Rank Math sitemap re-save on the blog (or a go for the `.github/triggers/blog-sitemap-fix.txt` toggle), (2) merge Brochures #467 + #470 and PDP #494–#496.
+
+**Next:** once the sitemap lists ~200 URLs, check Search Console discovery the following week. Expanding `goal-keywords.json` from untracked queries needs PDP PR #489 merged (it saves the query list in the snapshot).
+
 ## 2026-12-15 — Goal review
 
 - **Tracked**: 47  ·  🥇 top-3: **0** (+0)  ·  🎯 striking: 0  ·  📄 page-2: 0  ·  🕳️ deep: 1  ·  ∅ not-ranking: 46
