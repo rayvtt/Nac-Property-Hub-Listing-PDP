@@ -10,6 +10,14 @@ Weekly VN immigration-investment SEO rank reviews (most recent first).
 - **Regressions**: —
 - **Content gaps** (no page yet): hộ chiếu thứ hai, thị thực vàng, golden visa là gì, eb-5, thẻ xanh mỹ, đầu tư định cư mỹ, đầu tư định cư canada
 - **Quick wins** (striking 4–10, one push to top-3): —
+## 2026-12-15 — Goal review
+
+- **Tracked**: 47  ·  🥇 top-3: **0** (+0)  ·  🎯 striking: 0  ·  📄 page-2: 0  ·  🕳️ deep: 1  ·  ∅ not-ranking: 46
+- **Avg position** (ranked set): 22.5 (0 vs last review)
+- **Gainers**: —
+- **Regressions**: —
+- **Content gaps** (no page yet): hộ chiếu thứ hai, thị thực vàng, golden visa là gì, eb-5, thẻ xanh mỹ, đầu tư định cư mỹ, đầu tư định cư canada
+- **Quick wins** (striking 4–10, one push to top-3): —
 ## 2026-12-10 — Execution tick: no EB-5 page exists (12-09 note corrected); live cost article quotes EB-5 fees that changed on 30/11
 
 **De-dup first:** no SEO commit, goal-log entry or SEO task today before this run. Rank data is still the 12-07 snapshot (0/47 in top-3, `định cư malaysia` at 22.5). I did not re-measure. **Nothing to defend.**
