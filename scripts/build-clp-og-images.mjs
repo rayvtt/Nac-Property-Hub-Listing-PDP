@@ -68,8 +68,17 @@ const esc = (s) => String(s ?? '')
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
   .replace(/"/g, '&quot;').replace(/'/g, '&apos;');
 
-const stripInline = (s) => String(s ?? '')
-  .replace(/<\/?(?:strong|em|b|i)\b[^>]*>/gi, '')
+// cheerio runs with decodeEntities:false, so tagline HTML arrives still
+// entity-encoded ("Invest &amp; reside"). Decode before esc() re-encodes it,
+// otherwise the card prints a literal "&amp;" (every CLP card did, 12-2026).
+const decodeEntities = (s) => String(s ?? '')
+  .replace(/&nbsp;/g, ' ')
+  .replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+  .replace(/&quot;/g, '"').replace(/&(?:#39|apos);/g, "'")
+  .replace(/&amp;/g, '&');
+
+const stripInline = (s) => decodeEntities(String(s ?? '')
+  .replace(/<\/?(?:strong|em|b|i)\b[^>]*>/gi, ''))
   .replace(/\s+/g, ' ').trim();
 
 // CLP taglines wrap a tight headline phrase in <strong>…</strong> followed by
