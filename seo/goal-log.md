@@ -2,6 +2,23 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-17 — Execution tick: the CLP social cards are fixed (Cyprus panels, UK name)
+
+**De-dup first:** there was no SEO commit, goal-log entry or SEO task edit today before this run. The 12-16 work (the "&amp;" generator fix) is still unmerged in PR #497, so this run builds on that branch. Rank data is the 12-15 snapshot: 0 of 47 keywords in the top 3, and `định cư malaysia` at 22.5. I did not re-measure. **Nothing to defend.**
+
+**Item advanced: the two card defects that 12-16 left open** (these block the brochure og:image step):
+- **Cyprus showed two empty Limassol panels.** Both heroes are WP `.webp` uploads. resvg draws only PNG, JPEG and GIF, so it left the panels blank. `fetchAsDataUri` now reads the file's real format from its first bytes and converts WebP/AVIF to JPEG with `sharp` (added to `scripts/package.json`). If the conversion fails, it skips to the next candidate. I rebuilt the card locally and all 3 panels render (Limassol, Limassol, Paphos).
+- **The UK name ran off the right edge** at a fixed 98px. The name now shrinks to fit the panel (98px at most, 56px at least). Locally "Vương Quốc Anh" fits on one line.
+- **Panama "2 of 3 panels" is not a bug.** The CLP has only 2 Live listings, and the layout centres whatever it gets.
+
+The PNGs are not in the PR. The next `sync-notion-clp` run after the merge rebuilds all 12 cards.
+
+**Indexation check:** nothing was shipped in the last 14 days. The 27 keyword targets were last checked 12-15 (26 OK; the Malta CLP 301s, #1524).
+
+**Needs Ray:** merge PR #497 together with this one, or merge this one alone, since it includes #497's commits. After the next CLP sync, all 12 cards are clean.
+
+**Next:** once the cards are rebuilt, add og:title / og:description / og:image / twitter tags to the 7 brochures that have none (Cyprus, Greece, Portugal, UAE, UK, Panama, Turkey), using their country card. Portugal has no CLP card, so it needs a separate image choice.
+
 ## 2026-12-16 — Execution tick: social cards. Every CLP card printed a literal "&amp;" (fixed in the generator); 7 brochures still have no og:image
 
 **De-dup first:** no SEO commit, goal-log entry or SEO task edit today before this run. The 12-11 → 12-15 logs sit in open PDP PRs #494–#496 and branch `claude/serene-fermat-5l771s`. Rank data is the 12-15 snapshot (0/47 in top-3, `định cư malaysia` 22.5). I did not re-measure. **Nothing to defend.**

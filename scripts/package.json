@@ -23,7 +23,8 @@
     "@notionhq/client": "^2.2.15",
     "@resvg/resvg-js": "^2.6.2",
     "cheerio": "^1.0.0",
-    "googleapis": "^144.0.0"
+    "googleapis": "^144.0.0",
+    "sharp": "^0.33.5"
   },
   "engines": {
     "node": ">=20"
