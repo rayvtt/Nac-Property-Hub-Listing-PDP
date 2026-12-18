@@ -2,6 +2,23 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-18 — Execution tick: two brochure share images that 404 fixed (Brochures PR #477)
+
+**De-dup first:** no SEO commit, goal-log entry or SEO task edit today before this run. The 12-11 → 12-17 logs are still in open PDP PRs #494–#498; this entry sits on top of #498's branch. Rank data is the 12-15 snapshot (0/47 in top-3, `định cư malaysia` 22.5). I did not re-measure. **Nothing to defend.**
+
+**Re-checked, unchanged:** the blog `post-sitemap.xml` still lists 153 URLs with newest lastmod 2026-10-15 (#1535, P0). Brochures PRs #467 / #470 and PDP #489 / #494–#498 are still open. The CLP card fixes (#497 / #498) are not merged, so the 7-brochure og:image step queued on 12-17 is still blocked.
+
+**Item advanced (self-serve, #1558):** `/brochures/` (overview) and the Thailand LTR brochure pointed og:image, twitter:image and JSON-LD image at `nomadassetcollective.com/og/nac-brochures-overview-2026.jpg` and `/og/thailand-ltr-visa-2026.jpg`. Both return 404 (re-checked today), so both pages share with no preview.
+- **Overview:** a new 1200×630 photo triptych (London · Bangkok · St Kitts, cropped from the page's own card photos, no text), committed as `assets/og/nac-brochures-overview.jpg` and served from GitHub Pages after merge.
+- **Thailand:** the brochure's live 1920×1080 card photo (`blog…/2026/05/thailan.jpg`, 200); width/height tags updated.
+- Head-only change, no new backslashes, Thailand parity 15/15. **NAC-Program-Brochures PR #477**, not merged (merge → wp-sync → live). **Undo:** close the PR.
+
+**Indexation check:** 27 keyword target URLs fetched live. 26 return 200, are indexable and have one `<h1>`. The Malta CLP still 301s (#1524). Nothing new went live in the last 14 days.
+
+**Needs Ray:** (1) the Rank Math sitemap re-save on the blog (highest leverage: 46 of 47 keywords have zero impressions); (2) merge Brochures #477, #470, #467 and PDP #498 (it contains #497 and the 12-16/12-17 logs).
+
+**Next:** once #498 is merged and the CLP cards rebuild, add og:image / twitter tags to the 7 brochures that have none (Cyprus, Greece, Portugal, UAE, UK, Panama, Turkey).
+
 ## 2026-12-17 — Execution tick: the CLP social cards are fixed (Cyprus panels, UK name)
 
 **De-dup first:** there was no SEO commit, goal-log entry or SEO task edit today before this run. The 12-16 work (the "&amp;" generator fix) is still unmerged in PR #497, so this run builds on that branch. Rank data is the 12-15 snapshot: 0 of 47 keywords in the top 3, and `định cư malaysia` at 22.5. I did not re-measure. **Nothing to defend.**
