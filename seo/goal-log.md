@@ -2,6 +2,18 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-19 — Execution tick: share images + og/twitter tags on the 7 brochures that had none (Brochures PR #479)
+
+**De-dup first:** no SEO commit, goal-log entry or SEO task edit today before this run. This entry sits on top of #499's branch. Rank data is the 12-15 snapshot: 0 of 47 keywords in the top 3, and `định cư malaysia` at 22.5. I did not re-measure. **Nothing to defend.**
+
+**Item advanced (the step queued 12-16 → 12-18):** Cyprus, Greece, Portugal, UAE, UK, Panama and Turkey carried only `og:url`. I stopped waiting for the CLP cards (#498) and used each country's own overview-tile photo instead, cropped to 1200×630 and served from GitHub Pages (`assets/og/brochure-<country>.jpg`). Cyprus uses its Limassol Del Mar photo instead, because the tile shows Kyrenia, in the north of the island. Each page also gets og:title / og:description from its own title and meta description, plus a `summary_large_image` card. Head-only change, no backslashes, all 7 pass parity (15/15). **NAC-Program-Brochures PR #479** includes #477, so merging it closes out the brochure share images. **Undo:** close the PR.
+
+**Re-checked:** the blog `post-sitemap.xml` still lists 153 URLs, newest lastmod 2026-10-15 (#1535, P0). Nothing went live in the last 14 days, so there was nothing new to check for indexation. The 27 targets were last checked 12-18 (26 OK; the Malta CLP 301s, #1524).
+
+**Needs Ray:** (1) the Rank Math sitemap re-save on the blog; (2) merge Brochures #479 (it includes #477), #470 and #467, and PDP #499 (it includes #494–#498).
+
+**Next:** every self-serve item is now in an open PR. Next run: an on-page check of the 26 live targets for the keyword in title, meta and H1, or expand `goal-keywords.json` if that is already clean.
+
 ## 2026-12-18 — Execution tick: two brochure share images that 404 fixed (Brochures PR #477)
 
 **De-dup first:** no SEO commit, goal-log entry or SEO task edit today before this run. The 12-11 → 12-17 logs are still in open PDP PRs #494–#498; this entry sits on top of #498's branch. Rank data is the 12-15 snapshot (0/47 in top-3, `định cư malaysia` 22.5). I did not re-measure. **Nothing to defend.**
