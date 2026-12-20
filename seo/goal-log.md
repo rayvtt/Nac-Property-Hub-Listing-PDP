@@ -2,6 +2,25 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-20 — Execution tick: on-page check of the live targets; /brochures/ meta listed closed programmes (Brochures branch `claude/dreamy-volta-qjxaz6`)
+
+**De-dup first:** no SEO commit, goal-log entry or SEO task edit today before this run. The 12-11 → 12-19 logs are in open PDP PRs #494–#500; this entry sits on top of #500's branch. Rank data is the 12-15 snapshot: 0 of 47 in the top 3, `định cư malaysia` at 22.5. I did not re-measure. **Nothing to defend.**
+
+**On-page check (queued 12-19):** fetched all 40 keyword→URL pairs live and checked the keyword in title / meta description / H1 (accent-exact).
+- **CLPs are clean:** Greece, Cyprus, Turkey, Panama, Malaysia, Thailand, Australia, UK, Dubai, Singapore carry their keyword in title, meta and H1. Each has one `<h1>`.
+- **6 program brochures miss their keyword in the title** (Antigua, Italy, St Kitts, Montenegro, NZ ×2). Already fixed in open Brochures PRs #467 (titles) and #456 (og titles). Nothing new to do.
+- **Property Hub (`/property-hub-bat-dong-san/`) is the target for 5 keywords** (`đầu tư quốc tịch`, `quốc tịch thứ hai`, `định cư nước ngoài`, `đầu tư bất động sản định cư`, `đầu tư định cư châu âu`). Only the first is in the title and H1. One URL can't carry five head terms; this is a mapping problem, not an on-page one. Left for the next keyword-map pass.
+- **Homepage:** `đầu tư di trú` / `di trú đầu tư` are in neither title nor H1. The H1 is staff-edited hero copy, so I did not touch it.
+- **Portugal targets a blog article** whose title/H1 contain neither `golden visa bồ đào nha` nor `định cư bồ đào nha`. The Portugal brochure is the stronger canonical candidate; part of the consolidation decision (Ray).
+
+**Item shipped (self-serve):** the `/brochures/` overview, target for `chương trình đầu tư định cư`, had the keyword in title only, and its meta description, og:description and keywords listed **Spain (closed 03/04/2025), Australia SIV (closed 31/07/2024) and Grenada (no brochure, "coming soon")**, while leaving out Montenegro, Antigua, Nauru and Panama. They now list the same 16 open programmes as the page's own summary, and the meta description carries the keyword. The FAQPage answer "which programme has the strongest passport" said Malta *currently* gives an EU passport through CBI, and Spain via RBI. The CJEU ruled Malta's investor-citizenship scheme contrary to EU law on 29/04/2025 (C-181/23; curia.europa.eu, gov.mt statement). The answer now says so and points to MPRP. Head + JSON-LD only, JSON-LD parses, no backslashes. Branch `claude/dreamy-volta-qjxaz6` (stacked on #479), **no PR opened**. **Undo:** delete the branch.
+
+**Indexation check:** nothing went live in the last 14 days. 39 of 40 target fetches return 200 with one `<h1>`; the Malta CLP still 301s to Malaysia (#1524).
+
+**Needs Ray:** (1) the Rank Math sitemap re-save on the blog (#1535); (2) open/merge the brochures branch above (it includes #477 and #479); (3) merge PDP #500 (it includes #494–#499).
+
+**Next:** split the 5 Property Hub keywords onto better-fit URLs in `goal-keywords.json` (the brochures overview for `đầu tư định cư châu âu`, the second-passport draft for `quốc tịch thứ hai`), so each keyword has one page that can carry it.
+
 ## 2026-12-19 — Execution tick: share images + og/twitter tags on the 7 brochures that had none (Brochures PR #479)
 
 **De-dup first:** no SEO commit, goal-log entry or SEO task edit today before this run. This entry sits on top of #499's branch. Rank data is the 12-15 snapshot: 0 of 47 keywords in the top 3, and `định cư malaysia` at 22.5. I did not re-measure. **Nothing to defend.**
