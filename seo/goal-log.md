@@ -2,6 +2,25 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-21 — Execution tick: on-page audit of 40 live targets; 6 brochure titles now lead with their keyword (Brochures PR #482, awaiting merge)
+
+**De-dup first:** no SEO commit, goal-log entry or SEO task since the 12-10 tick. Rank data is the 12-15 snapshot (0/47 in top-3, nothing in striking range). I did not re-measure. **Nothing to defend.**
+
+**On-page audit (the 12-10 "next"):** fetched all 40 keyword→URL pairs live and checked whether the exact keyword appears in `<title>`, meta description and `<h1>`. 14 pairs pass title + H1. Every CLP (Hy Lạp, Síp, Thổ Nhĩ Kỳ, Panama, Malaysia, Thái Lan, Úc, Anh, Dubai, Singapore) passes. The weak group is the brochures: their H1s are display art ("Quốc Tịch / Antigua & Barbuda") and their titles led with the English programme name.
+
+**Shipped (meta only):** Brochures PR #482 rewrites 6 `<title>`s to lead with the target keyword: quốc tịch antigua · định cư ý · mm2h là gì (P1) · định cư montenegro · quốc tịch st kitts và nevis · golden visa new zealand (the NZ title also drops from 97 to 87 chars, and its VI setLang title matches). Parity 15/15 on all 6. **The squash-merge was blocked in this run, so the PR is open and nothing is live yet.**
+
+**Left for later (not changed):**
+- Homepage targets (`đầu tư di trú`, `di trú đầu tư`) and Property Hub targets (`quốc tịch thứ hai`, `định cư nước ngoài`, `đầu tư bất động sản định cư`, `đầu tư định cư châu âu`) point at pages whose title can hold only one or two of them. These are keyword-to-URL mapping questions, not title fixes.
+- Blog targets `golden visa bồ đào nha` / `định cư bồ đào nha` (title "Tại Sao Bồ Đào Nha Vẫn Là Lựa Chọn Hàng Đầu Châu Âu"), `friendly nations visa panama`, `chi phí đầu tư định cư`: titles come from Notion. They should be retitled in Site CMS, not on WP.
+- Malta CLP still 301s, and it lands on the **Malaysia** CLP (#1524), so `định cư malta` points at the wrong country.
+
+**Indexation check:** all 40 targets return 200 with one `<h1>`; only the Malta redirect above is off.
+
+**Needs Ray:** merge Brochures PR #482. Everything listed as blocked on 12-10 is unchanged (EB-5 fee fix, Canada/US keyword decision, 2 SUV posts).
+
+**Next:** retitle the Portugal blog target in Site CMS (2 keywords, 0 in title) as a draft edit for approval, then the homepage/hub keyword mapping.
+
 ## 2026-12-15 — Goal review
 
 - **Tracked**: 47  ·  🥇 top-3: **0** (+0)  ·  🎯 striking: 0  ·  📄 page-2: 0  ·  🕳️ deep: 1  ·  ∅ not-ranking: 46
