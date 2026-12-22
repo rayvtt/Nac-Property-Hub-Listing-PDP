@@ -9,7 +9,7 @@ Weekly VN immigration-investment SEO rank reviews (most recent first).
 **Found:** nothing from this loop has reached `main` since 12-10. 13 PDP PRs and 8 brochure PRs were open. Because each run starts from `main`, runs could not see earlier logs, and the same 6 brochure titles were rewritten three times (#448, #467, #482).
 
 **Item advanced: consolidated, not redone.**
-- **Brochures, branch `claude/dreamy-volta-di48tv`:** #448, #450, #456, #470, #477, #479, plus the 12-20 `/brochures/` meta + FAQ fix that had no PR. For the 6 contested titles it keeps the #456 set: keyword first, 54–65 characters, og/twitter titles matching, and the New Zealand title covers both of its keywords. This supersedes #467 and #482. No conflicts, all 16 changed brochure pages in the parity family pass 15/15, JSON-LD parses on every changed page.
+- **Brochures, branch `claude/dreamy-volta-di48tv`:** #448, #450, #456, #470, #477, #479, plus the 12-20 `/brochures/` meta + FAQ fix that had no PR. For the 6 contested titles it keeps the #456 set: keyword first, 54–65 characters, og/twitter titles matching, and the New Zealand title covers both of its keywords. This supersedes #467 and #482. No conflicts, all 15 changed country brochures pass 15/15, JSON-LD parses on every changed page.
 - **PDP, branch `claude/serene-fermat-di48tv`:** the Greece title that leads with "Golden Visa Hy Lạp" (#484), untracked-query discovery + the Canada hold (#489, #490), the CLP social-card fixes (#497, #498), and all 16 missing log entries (11-28 → 12-21), including 12-15 and 12-20, which were never in a PR. This covers #484–#486, #488–#490 and #494–#500.
 - Nothing is merged or live. The old PRs are left open; they can be closed once the two new ones are merged.
 
