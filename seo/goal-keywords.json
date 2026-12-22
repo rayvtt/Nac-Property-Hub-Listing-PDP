@@ -49,7 +49,7 @@
 
     { "kw": "đầu tư định cư châu âu", "cluster": "region", "intent": "commercial", "surface": "hub", "priority": "P0", "target_url": "https://nomadassetcollective.com/property-hub-bat-dong-san/" },
     { "kw": "đầu tư định cư mỹ", "cluster": "region", "intent": "commercial", "surface": "blog", "priority": "P1", "target_url": null },
-    { "kw": "đầu tư định cư canada", "cluster": "region", "intent": "commercial", "surface": "blog", "priority": "P2", "target_url": null },
+    { "kw": "đầu tư định cư canada", "cluster": "region", "intent": "commercial", "surface": "blog", "priority": "P2", "target_url": null, "hold": "2026-12-03: Canada Start-up Visa closed to new applications 31 Dec 2025 (IRCC notice 2025-12-19); Self-Employed paused; Ray rejected the Canada pillar (SEO-1520, Archived). No open investment route to anchor a page. Revisit when IRCC launches the entrepreneur pilot." },
     { "kw": "đầu tư định cư úc", "cluster": "region", "intent": "commercial", "surface": "clp", "priority": "P1", "target_url": "https://nomadassetcollective.com/property-hub-bat-dong-san/australia/" },
     { "kw": "đầu tư định cư anh", "cluster": "country", "intent": "commercial", "surface": "clp", "priority": "P1", "target_url": "https://nomadassetcollective.com/property-hub-bat-dong-san/united-kingdom/" },
     { "kw": "đầu tư định cư dubai", "cluster": "country", "intent": "commercial", "surface": "clp", "priority": "P2", "target_url": "https://nomadassetcollective.com/property-hub-bat-dong-san/uae/" },
