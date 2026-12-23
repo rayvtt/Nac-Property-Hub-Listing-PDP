@@ -2,6 +2,21 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-23 — Execution tick: share images for the last 5 brochures (branch only, not live)
+
+**De-dup first:** no execution tick today before this run. Rank data is the 12-21 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, so this run branched from them, not from `main`.
+
+**Item advanced (SEO-1558, Approved):** Antigua, Italy, Malaysia, Montenegro and St Kitts now have og:image + twitter:image (1200×630, `assets/og/brochure-<country>.jpg`) and a large-image card. A duplicate `og:url` tag was removed on each. Head-only change, parity 15/15 on all 5. Branch `claude/dreamy-volta-rlnvrr` (commit d2c8d2e7) = PR #485 plus this one commit. No new PR opened. **Undo:** delete the branch.
+- Photos come from images NAC pages already use. Antigua uses its overview-tile photo, a generic ocean wave: the brochure hero is hosted on a third-party site (glamofnyc.com), so it was not copied. A real Antigua photo would be better.
+- The older branch `claude/dreamy-volta-2s2tbv` (12-05) did the same job by linking images directly. This work replaces its og:image tags for these 5 and #485 does for the 7 others.
+- Australia (closed programme, #1541) and Nauru (copy of the Antigua brochure, #1540) still have no share image, on purpose: both need a content decision first.
+
+**Indexation check:** nothing shipped live in the last 14 days. All 27 target URLs return 200 with one `<h1>` and no noindex; the Malta CLP still redirects to the Malaysia CLP (#1524). The blog `post-sitemap.xml` is still frozen: 153 URLs, newest 2026-10-15 (#1535, P0).
+
+**Needs Ray:** (1) re-save the Rank Math sitemap on the blog (#1535); (2) merge PDP #501 and Brochures #485; (3) Malta redirect (#1524); (4) factual fixes in live articles: EB-5 fees (SEO-1564), Canada Start-up Visa (SEO-1563, SEO-1556), Panama threshold (SEO-1565).
+
+**Next:** the Portugal blog retitle as a draft (SEO-1555). If the PRs are still open, branch from `claude/serene-fermat-rlnvrr` and `claude/dreamy-volta-rlnvrr`.
+
 ## 2026-12-22 — Execution tick: the unmerged pile is now one branch per repo
 
 **De-dup first:** no execution tick today before this run. Rank data is the 12-21 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** The drop in average position (22.5 → 32.8) is not a loss: `định cư malaysia` held at 22.5 and a second keyword entered, `golden visa hy lạp` at 43 (2 impressions), on its intended page, the Greece CLP.
