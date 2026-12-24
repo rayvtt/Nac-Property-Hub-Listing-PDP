@@ -2,6 +2,22 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-24 — Execution tick: Portugal article draft; the live page promises a 5-year EU passport that no longer exists
+
+**De-dup first:** no execution tick today before this run. Rank data is the 12-21 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, so this run branched from `claude/serene-fermat-rlnvrr`.
+
+**Item advanced (SEO-1555, target for `golden visa bồ đào nha` + `định cư bồ đào nha`):** a full draft is in the task page body: title, VI + EN excerpts, a new H2 with the second keyword, and corrected sections. It was not put in the Site CMS article, because saving a live article there re-publishes it. https://app.notion.com/p/42348ec25e8681309c14e58793ad8132
+- **Wrong facts found in the live article:** (1) citizenship after 5 years: Lei Orgânica 1/2026, in force 19/05/2026, requires 10 for Vietnamese nationals (official text read); (2) it sells the NHR tax regime, revoked from 01/01/2024 (tax authority leaflet read); (3) it calls the 2-year temporary permit permanent residence with free movement in all 27 EU countries.
+- A second live article (*Cập Nhật 2026: Bồ Đào Nha Golden Visa*) repeats the 5-year claim. Replacement sentences are in the same draft.
+- SEO-1527 proposed an excerpt with the same false claim. It is now marked "do not use" and points to SEO-1555.
+- Not verified: the article's fund returns, costs and processing times, and the published text of the 2027 budget's fund-rule change. All are flagged in the draft.
+
+**Indexation check:** nothing shipped live in the last 14 days. All 27 target URLs return 200 with one `<h1>` and no noindex; the Malta CLP still redirects to the Malaysia CLP (#1524). The newest entry in the blog `post-sitemap.xml` is still 2026-10-15 (#1535, P0).
+
+**Needs Ray:** (1) apply the Portugal draft (SEO-1555); (2) re-save the Rank Math sitemap on the blog (#1535); (3) merge PDP #501 and Brochures #485; (4) Malta redirect (#1524); (5) factual fixes in live articles: SEO-1556, 1563, 1564, 1565.
+
+**Next:** check the unpublished golden visa and second-passport explainer drafts for the same 5-year Portugal claim before Ray approves them. If the PRs are still open, branch from `claude/serene-fermat-c3os8k`.
+
 ## 2026-12-23 — Execution tick: share images for the last 5 brochures (branch only, not live)
 
 **De-dup first:** no execution tick today before this run. Rank data is the 12-21 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, so this run branched from them, not from `main`.
