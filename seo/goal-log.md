@@ -2,6 +2,27 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-25 — Execution tick: fact check of the 2 unpublished explainers; Antigua and St Kitts closing dates added
+
+**De-dup first:** no execution tick today before this run. Rank data is the 12-21 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, so this run branched from `claude/serene-fermat-c3os8k`.
+
+**Item advanced (queued 12-24):** both explainer drafts checked against official sources and corrected in VI + EN. They are still drafts (Idea / Waiting to Review).
+- **Neither draft had the 5-year Portugal claim.** The golden visa draft (`thị thực vàng`, `golden visa là gì`) now gives Portugal's 10-year rule as its example. https://app.notion.com/p/42448ec25e8681c6b8bafecc45d89f30
+- **The second-passport draft (`hộ chiếu thứ hai`) was out of date.** https://app.notion.com/p/42548ec25e86812db51dc5013871b887
+  - Antigua and St Kitts both announced on 26/11/2026 that they take new files until 31/01/2029, process until 31/12/2029 and end on 01/01/2030 (Antigua CIU press release, SKNIS). Added to the summary, table, analysis and closing.
+  - "US$230,000 is the lowest Caribbean entry" was wrong: Dominica's unit lists US$200,000. Removed, also from the excerpt, along with "cheapest and fastest".
+  - Added Antigua's 5-day residence rule and the July 2026 bill to raise it to 30, plus the US visa suspension for Antiguan nationals since 01/01/2026.
+- **Not confirmed:** whether Antigua's 30-day bill is law, and whether the US suspension has changed since the State Department page was written. Re-check both before publishing.
+- **Undo:** Notion page history on each draft.
+
+**Filed SEO-1567 (P1):** the live Antigua brochure (target for `quốc tịch antigua`) does not mention the closing dates; the St Kitts brochure does. Replacement lines are in the task. https://app.notion.com/p/44148ec25e86817ea9ede5b051bc4bc5
+
+**Indexation check:** nothing shipped live in the last 14 days. All 27 target URLs return 200 with one `<h1>` and no noindex; the Malta CLP still redirects to the Malaysia CLP (#1524). The newest entry in the blog `post-sitemap.xml` is still 2026-10-15 (#1535, P0).
+
+**Needs Ray:** (1) Antigua brochure fix (SEO-1567); (2) approve or reject the 2 explainer drafts; (3) apply the Portugal draft (SEO-1555); (4) re-save the Rank Math sitemap on the blog (#1535); (5) merge PDP #501 and Brochures #485; (6) Malta redirect (#1524); (7) factual fixes in live articles: SEO-1556, 1563, 1564, 1565.
+
+**Next:** read the live Antigua and Caribbean blog posts for the same missing closing dates and add exact replacement lines to SEO-1567. If the PRs are still open, branch from `claude/serene-fermat-k2vfgr`.
+
 ## 2026-12-24 — Execution tick: Portugal article draft; the live page promises a 5-year EU passport that no longer exists
 
 **De-dup first:** no execution tick today before this run. Rank data is the 12-21 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, so this run branched from `claude/serene-fermat-rlnvrr`.
