@@ -2,6 +2,22 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-26 — Execution tick: Caribbean blog posts checked; 1 live comparison sells US E-2 access that Antigua does not have
+
+**De-dup first:** no execution tick today before this run. Rank data is the 12-21 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, so this run includes `claude/serene-fermat-k2vfgr`.
+
+**Item advanced (queued 12-25, SEO-1567):** read the live Caribbean posts. None of the evergreen ones mentions a closing date (only newsletters 35 and 39 do). Exact VI + EN lines for 5 posts are in the task: https://app.notion.com/p/44148ec25e86817ea9ede5b051bc4bc5
+- **More programmes are closing than the 12-25 entry said.** Dominica stops taking new files by 01/02/2029 and ends 01/01/2030 (Prime Minister's address, read). Grenada has the same timetable as a European Commission proposal, not agreed (IMA Circular No. 4 of 2026, read). Saint Lucia: trade press only, official notice not found, so left out.
+- **Found while reading, filed as a new P1 task:** *Antigua vs Grenada 2026* (WP 738) argues that both passports open the US E-2 visa. Antigua has no investment treaty with the US (State Department treaty table: Grenada listed, Antigua not). It also quotes old prices (Antigua 130,000 USD, official 230,000). *Grenada CBI 2026* (WP 704) has old prices and omits the 3-year residence rule; *Nauru CBI 2026* (WP 721) repeats the E-2 claim. Replacement table and lines included: https://app.notion.com/p/44248ec25e86814ab089e200d7fa057c
+- **Second-passport draft updated** (VI + EN, still a draft): Dominica and Grenada added, with sources. Undo: Notion page history.
+- **Not confirmed:** the State Department's E-2 visa country list (403 here) and the text of 9 FAM 402.9. The 3-year rule comes from NAC's own InterContinental Grenada article.
+
+**Indexation check:** nothing shipped live by this loop in the last 14 days. 26 of 27 target URLs return 200 with one `<h1>` and no noindex; the Malta CLP still redirects to the Malaysia CLP (#1524). The newest entry in the blog `post-sitemap.xml` is still 2026-10-15 (#1535, P0).
+
+**Needs Ray:** (1) take down or fix *Antigua vs Grenada*; (2) OK the closing-date lines (SEO-1567, blog + brochure); (3) approve or reject the 2 explainer drafts; (4) apply the Portugal draft (SEO-1555); (5) re-save the Rank Math sitemap on the blog (#1535); (6) merge PDP #501 and Brochures #485; (7) Malta redirect (#1524); (8) factual fixes: SEO-1556, 1563, 1564, 1565.
+
+**Next:** prepare a full corrected draft of *Grenada CBI 2026* (WP 704) in its task, with the cost table recalculated. If the PRs are still open, branch from `claude/serene-fermat-0xl74n`.
+
 ## 2026-12-25 — Execution tick: fact check of the 2 unpublished explainers; Antigua and St Kitts closing dates added
 
 **De-dup first:** no execution tick today before this run. Rank data is the 12-21 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, so this run branched from `claude/serene-fermat-c3os8k`.
