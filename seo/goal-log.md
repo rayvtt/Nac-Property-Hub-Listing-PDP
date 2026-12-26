@@ -2,6 +2,42 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-22 — Execution tick: the unmerged pile is now one branch per repo
+
+**De-dup first:** no execution tick today before this run. Rank data is the 12-21 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** The drop in average position (22.5 → 32.8) is not a loss: `định cư malaysia` held at 22.5 and a second keyword entered, `golden visa hy lạp` at 43 (2 impressions), on its intended page, the Greece CLP.
+
+**Found:** nothing from this loop has reached `main` since 12-10. 13 PDP PRs and 8 brochure PRs were open. Because each run starts from `main`, runs could not see earlier logs, and the same 6 brochure titles were rewritten three times (#448, #467, #482).
+
+**Item advanced: consolidated, not redone.**
+- **Brochures, branch `claude/dreamy-volta-di48tv`:** #448, #450, #456, #470, #477, #479, plus the 12-20 `/brochures/` meta + FAQ fix that had no PR. For the 6 contested titles it keeps the #456 set: keyword first, 54–65 characters, og/twitter titles matching, and the New Zealand title covers both of its keywords. This supersedes #467 and #482. No conflicts, all 15 changed country brochures pass 15/15, JSON-LD parses on every changed page.
+- **PDP, branch `claude/serene-fermat-di48tv`:** the Greece title that leads with "Golden Visa Hy Lạp" (#484), untracked-query discovery + the Canada hold (#489, #490), the CLP social-card fixes (#497, #498), and all 16 missing log entries (11-28 → 12-21), including 12-15 and 12-20, which were never in a PR. This covers #484–#486, #488–#490 and #494–#500.
+- Nothing is merged or live. The old PRs are left open; they can be closed once the two new ones are merged.
+
+**Indexation check:** nothing shipped live in the last 14 days. All 27 target URLs return 200 with one `<h1>` and no noindex. The Malta CLP still redirects to the Malaysia CLP (#1524). The blog `post-sitemap.xml` is still frozen: 153 URLs, newest 2026-10-15 (#1535, P0).
+
+**Needs Ray:** (1) merge the two consolidated PRs; (2) re-save the Rank Math sitemap on the blog (#1535); (3) Malta redirect (#1524); (4) two factual fixes in live articles: EB-5 fees (SEO-1564) and the closed Canada Start-up Visa (SEO-1563).
+
+**Next:** if the PRs are still open, the next run must branch from `claude/serene-fermat-di48tv` and `claude/dreamy-volta-di48tv`, not from `main`. Then: og:image for the 5 brochures that still have none (Antigua, Italy, Malaysia, Montenegro, St Kitts), and the Portugal blog retitle as a draft.
+
+## 2026-12-21 — Execution tick: on-page audit of 40 live targets; 6 brochure titles now lead with their keyword (Brochures PR #482, awaiting merge)
+
+**De-dup first:** no SEO commit, goal-log entry or SEO task since the 12-10 tick. Rank data is the 12-15 snapshot (0/47 in top-3, nothing in striking range). I did not re-measure. **Nothing to defend.**
+
+**On-page audit (the 12-10 "next"):** fetched all 40 keyword→URL pairs live and checked whether the exact keyword appears in `<title>`, meta description and `<h1>`. 14 pairs pass title + H1. Every CLP (Hy Lạp, Síp, Thổ Nhĩ Kỳ, Panama, Malaysia, Thái Lan, Úc, Anh, Dubai, Singapore) passes. The weak group is the brochures: their H1s are display art ("Quốc Tịch / Antigua & Barbuda") and their titles led with the English programme name.
+
+**Shipped (meta only):** Brochures PR #482 rewrites 6 `<title>`s to lead with the target keyword: quốc tịch antigua · định cư ý · mm2h là gì (P1) · định cư montenegro · quốc tịch st kitts và nevis · golden visa new zealand (the NZ title also drops from 97 to 87 chars, and its VI setLang title matches). Parity 15/15 on all 6. **The squash-merge was blocked in this run, so the PR is open and nothing is live yet.**
+
+**Left for later (not changed):**
+- Homepage targets (`đầu tư di trú`, `di trú đầu tư`) and Property Hub targets (`quốc tịch thứ hai`, `định cư nước ngoài`, `đầu tư bất động sản định cư`, `đầu tư định cư châu âu`) point at pages whose title can hold only one or two of them. These are keyword-to-URL mapping questions, not title fixes.
+- Blog targets `golden visa bồ đào nha` / `định cư bồ đào nha` (title "Tại Sao Bồ Đào Nha Vẫn Là Lựa Chọn Hàng Đầu Châu Âu"), `friendly nations visa panama`, `chi phí đầu tư định cư`: titles come from Notion. They should be retitled in Site CMS, not on WP.
+- Malta CLP still 301s, and it lands on the **Malaysia** CLP (#1524), so `định cư malta` points at the wrong country.
+
+**Indexation check:** all 40 targets return 200 with one `<h1>`; only the Malta redirect above is off.
+
+**Needs Ray:** merge Brochures PR #482. Everything listed as blocked on 12-10 is unchanged (EB-5 fee fix, Canada/US keyword decision, 2 SUV posts).
+
+**Next:** retitle the Portugal blog target in Site CMS (2 keywords, 0 in title) as a draft edit for approval, then the homepage/hub keyword mapping.
+
 ## 2026-12-21 — Goal review
 
 - **Tracked**: 47  ·  🥇 top-3: **0** (+0)  ·  🎯 striking: 0  ·  📄 page-2: 0  ·  🕳️ deep: 2  ·  ∅ not-ranking: 45
@@ -10,6 +46,110 @@ Weekly VN immigration-investment SEO rank reviews (most recent first).
 - **Regressions**: —
 - **Content gaps** (no page yet): hộ chiếu thứ hai, thị thực vàng, golden visa là gì, eb-5, thẻ xanh mỹ, đầu tư định cư mỹ, đầu tư định cư canada
 - **Quick wins** (striking 4–10, one push to top-3): —
+## 2026-12-20 — Execution tick: on-page check of the live targets; /brochures/ meta listed closed programmes (Brochures branch `claude/dreamy-volta-qjxaz6`)
+
+**De-dup first:** no SEO commit, goal-log entry or SEO task edit today before this run. The 12-11 → 12-19 logs are in open PDP PRs #494–#500; this entry sits on top of #500's branch. Rank data is the 12-15 snapshot: 0 of 47 in the top 3, `định cư malaysia` at 22.5. I did not re-measure. **Nothing to defend.**
+
+**On-page check (queued 12-19):** fetched all 40 keyword→URL pairs live and checked the keyword in title / meta description / H1 (accent-exact).
+- **CLPs are clean:** Greece, Cyprus, Turkey, Panama, Malaysia, Thailand, Australia, UK, Dubai, Singapore carry their keyword in title, meta and H1. Each has one `<h1>`.
+- **6 program brochures miss their keyword in the title** (Antigua, Italy, St Kitts, Montenegro, NZ ×2). Already fixed in open Brochures PRs #467 (titles) and #456 (og titles). Nothing new to do.
+- **Property Hub (`/property-hub-bat-dong-san/`) is the target for 5 keywords** (`đầu tư quốc tịch`, `quốc tịch thứ hai`, `định cư nước ngoài`, `đầu tư bất động sản định cư`, `đầu tư định cư châu âu`). Only the first is in the title and H1. One URL can't carry five head terms; this is a mapping problem, not an on-page one. Left for the next keyword-map pass.
+- **Homepage:** `đầu tư di trú` / `di trú đầu tư` are in neither title nor H1. The H1 is staff-edited hero copy, so I did not touch it.
+- **Portugal targets a blog article** whose title/H1 contain neither `golden visa bồ đào nha` nor `định cư bồ đào nha`. The Portugal brochure is the stronger canonical candidate; part of the consolidation decision (Ray).
+
+**Item shipped (self-serve):** the `/brochures/` overview, target for `chương trình đầu tư định cư`, had the keyword in title only, and its meta description, og:description and keywords listed **Spain (closed 03/04/2025), Australia SIV (closed 31/07/2024) and Grenada (no brochure, "coming soon")**, while leaving out Montenegro, Antigua, Nauru and Panama. They now list the same 16 open programmes as the page's own summary, and the meta description carries the keyword. The FAQPage answer "which programme has the strongest passport" said Malta *currently* gives an EU passport through CBI, and Spain via RBI. The CJEU ruled Malta's investor-citizenship scheme contrary to EU law on 29/04/2025 (C-181/23; curia.europa.eu, gov.mt statement). The answer now says so and points to MPRP. Head + JSON-LD only, JSON-LD parses, no backslashes. Branch `claude/dreamy-volta-qjxaz6` (stacked on #479), **no PR opened**. **Undo:** delete the branch.
+
+**Indexation check:** nothing went live in the last 14 days. 39 of 40 target fetches return 200 with one `<h1>`; the Malta CLP still 301s to Malaysia (#1524).
+
+**Needs Ray:** (1) the Rank Math sitemap re-save on the blog (#1535); (2) open/merge the brochures branch above (it includes #477 and #479); (3) merge PDP #500 (it includes #494–#499).
+
+**Next:** split the 5 Property Hub keywords onto better-fit URLs in `goal-keywords.json` (the brochures overview for `đầu tư định cư châu âu`, the second-passport draft for `quốc tịch thứ hai`), so each keyword has one page that can carry it.
+
+## 2026-12-19 — Execution tick: share images + og/twitter tags on the 7 brochures that had none (Brochures PR #479)
+
+**De-dup first:** no SEO commit, goal-log entry or SEO task edit today before this run. This entry sits on top of #499's branch. Rank data is the 12-15 snapshot: 0 of 47 keywords in the top 3, and `định cư malaysia` at 22.5. I did not re-measure. **Nothing to defend.**
+
+**Item advanced (the step queued 12-16 → 12-18):** Cyprus, Greece, Portugal, UAE, UK, Panama and Turkey carried only `og:url`. I stopped waiting for the CLP cards (#498) and used each country's own overview-tile photo instead, cropped to 1200×630 and served from GitHub Pages (`assets/og/brochure-<country>.jpg`). Cyprus uses its Limassol Del Mar photo instead, because the tile shows Kyrenia, in the north of the island. Each page also gets og:title / og:description from its own title and meta description, plus a `summary_large_image` card. Head-only change, no backslashes, all 7 pass parity (15/15). **NAC-Program-Brochures PR #479** includes #477, so merging it closes out the brochure share images. **Undo:** close the PR.
+
+**Re-checked:** the blog `post-sitemap.xml` still lists 153 URLs, newest lastmod 2026-10-15 (#1535, P0). Nothing went live in the last 14 days, so there was nothing new to check for indexation. The 27 targets were last checked 12-18 (26 OK; the Malta CLP 301s, #1524).
+
+**Needs Ray:** (1) the Rank Math sitemap re-save on the blog; (2) merge Brochures #479 (it includes #477), #470 and #467, and PDP #499 (it includes #494–#498).
+
+**Next:** every self-serve item is now in an open PR. Next run: an on-page check of the 26 live targets for the keyword in title, meta and H1, or expand `goal-keywords.json` if that is already clean.
+
+## 2026-12-18 — Execution tick: two brochure share images that 404 fixed (Brochures PR #477)
+
+**De-dup first:** no SEO commit, goal-log entry or SEO task edit today before this run. The 12-11 → 12-17 logs are still in open PDP PRs #494–#498; this entry sits on top of #498's branch. Rank data is the 12-15 snapshot (0/47 in top-3, `định cư malaysia` 22.5). I did not re-measure. **Nothing to defend.**
+
+**Re-checked, unchanged:** the blog `post-sitemap.xml` still lists 153 URLs with newest lastmod 2026-10-15 (#1535, P0). Brochures PRs #467 / #470 and PDP #489 / #494–#498 are still open. The CLP card fixes (#497 / #498) are not merged, so the 7-brochure og:image step queued on 12-17 is still blocked.
+
+**Item advanced (self-serve, #1558):** `/brochures/` (overview) and the Thailand LTR brochure pointed og:image, twitter:image and JSON-LD image at `nomadassetcollective.com/og/nac-brochures-overview-2026.jpg` and `/og/thailand-ltr-visa-2026.jpg`. Both return 404 (re-checked today), so both pages share with no preview.
+- **Overview:** a new 1200×630 photo triptych (London · Bangkok · St Kitts, cropped from the page's own card photos, no text), committed as `assets/og/nac-brochures-overview.jpg` and served from GitHub Pages after merge.
+- **Thailand:** the brochure's live 1920×1080 card photo (`blog…/2026/05/thailan.jpg`, 200); width/height tags updated.
+- Head-only change, no new backslashes, Thailand parity 15/15. **NAC-Program-Brochures PR #477**, not merged (merge → wp-sync → live). **Undo:** close the PR.
+
+**Indexation check:** 27 keyword target URLs fetched live. 26 return 200, are indexable and have one `<h1>`. The Malta CLP still 301s (#1524). Nothing new went live in the last 14 days.
+
+**Needs Ray:** (1) the Rank Math sitemap re-save on the blog (highest leverage: 46 of 47 keywords have zero impressions); (2) merge Brochures #477, #470, #467 and PDP #498 (it contains #497 and the 12-16/12-17 logs).
+
+**Next:** once #498 is merged and the CLP cards rebuild, add og:image / twitter tags to the 7 brochures that have none (Cyprus, Greece, Portugal, UAE, UK, Panama, Turkey).
+
+## 2026-12-17 — Execution tick: the CLP social cards are fixed (Cyprus panels, UK name)
+
+**De-dup first:** there was no SEO commit, goal-log entry or SEO task edit today before this run. The 12-16 work (the "&amp;" generator fix) is still unmerged in PR #497, so this run builds on that branch. Rank data is the 12-15 snapshot: 0 of 47 keywords in the top 3, and `định cư malaysia` at 22.5. I did not re-measure. **Nothing to defend.**
+
+**Item advanced: the two card defects that 12-16 left open** (these block the brochure og:image step):
+- **Cyprus showed two empty Limassol panels.** Both heroes are WP `.webp` uploads. resvg draws only PNG, JPEG and GIF, so it left the panels blank. `fetchAsDataUri` now reads the file's real format from its first bytes and converts WebP/AVIF to JPEG with `sharp` (added to `scripts/package.json`). If the conversion fails, it skips to the next candidate. I rebuilt the card locally and all 3 panels render (Limassol, Limassol, Paphos).
+- **The UK name ran off the right edge** at a fixed 98px. The name now shrinks to fit the panel (98px at most, 56px at least). Locally "Vương Quốc Anh" fits on one line.
+- **Panama "2 of 3 panels" is not a bug.** The CLP has only 2 Live listings, and the layout centres whatever it gets.
+
+The PNGs are not in the PR. The next `sync-notion-clp` run after the merge rebuilds all 12 cards.
+
+**Indexation check:** nothing was shipped in the last 14 days. The 27 keyword targets were last checked 12-15 (26 OK; the Malta CLP 301s, #1524).
+
+**Needs Ray:** merge PR #497 together with this one, or merge this one alone, since it includes #497's commits. After the next CLP sync, all 12 cards are clean.
+
+**Next:** once the cards are rebuilt, add og:title / og:description / og:image / twitter tags to the 7 brochures that have none (Cyprus, Greece, Portugal, UAE, UK, Panama, Turkey), using their country card. Portugal has no CLP card, so it needs a separate image choice.
+
+## 2026-12-16 — Execution tick: social cards. Every CLP card printed a literal "&amp;" (fixed in the generator); 7 brochures still have no og:image
+
+**De-dup first:** no SEO commit, goal-log entry or SEO task edit today before this run. The 12-11 → 12-15 logs sit in open PDP PRs #494–#496 and branch `claude/serene-fermat-5l771s`. Rank data is the 12-15 snapshot (0/47 in top-3, `định cư malaysia` 22.5). I did not re-measure. **Nothing to defend.**
+
+**Still blocked (unchanged, re-checked today):** blog `post-sitemap.xml` still lists 153 URLs (#1535, P0). Brochures PRs #467 / #470 and PDP #489 / #494–#496 are still open.
+
+**Item advanced: the 55 auto-applicable "Missing og:image / canonical" tasks (May audit).** I fetched all 43 URLs live:
+- **/compares/*, /citizenship-region/*, /residence-region/* (21 tasks):** still indexable, no og:image. These are the CPT pages the consolidation plan sends to noindex + 301 (Ray's WP admin). Adding images there is wasted work, so I left them.
+- **/blocks/* (6 canonical tasks):** return 200 with an empty body. Same bucket: they belong in the CPT noindex step.
+- **Brochures (13 brochure pages, tasks #1141–1153 + #1183–1199):** live pages carry `og:url` only: no og:title, og:description, og:image or twitter tags, so every share shows a bare link. Open Brochures #456 adds title/description (no image) to 6 of them. The other 7 (Cyprus, Greece, Portugal, UAE, UK, Panama, Turkey) have nothing.
+
+**Why I did not add images to those 7:** the obvious source is the per-country CLP card (`og-images/clp-<cc>.png`, 1200×630), but looking at them showed that **all 12 live CLP cards print a literal "&amp;"** in the EN line ("Invest &amp; reside in Cyprus"). Cause: `build-clp-og-images.mjs` reads the tagline with cheerio `decodeEntities:false`, then `esc()` encodes it a second time. **Fixed** on `claude/serene-fermat-4qsjhn` (decode before escaping; verified by rebuilding the Cyprus card locally: the line now reads "Invest & reside in Cyprus"). The cards rebuild on the first `sync-notion-clp` run after merge.
+
+Two card defects the fix does not cover, so the brochures still should not borrow these cards yet:
+- **Cyprus:** the two Limassol panels render empty (the hero image does not load; the live card has the same gap).
+- **UK and Panama:** the country name / subline is clipped at the right edge ("Vương Quốc A…"); Panama also shows only 2 of 3 panels.
+
+**Needs Ray:** merge the generator fix (PR below). After the next CLP sync, the Cyprus/UK/Panama layout issues are the only ones left; once fixed, the 7 brochures can take their country card as og:image in one commit.
+
+**Indexation check:** nothing new shipped in the last 14 days; the 27 keyword targets were checked 12-15 (26 OK, Malta CLP 301).
+
+**Next:** add og:image + twitter tags to the 7 brochures once the cards are clean (Greece / UAE / Turkey cards are already fine after the fix).
+
+## 2026-12-15 — Execution tick: weekly snapshot re-run (the 12-14 cron never fired); still 0/47, Search Console sees only 91 queries
+
+**De-dup first:** no SEO commit, goal-log entry or SEO task edit today before this run. The 12-11, 12-13 and 12-14 logs are in PDP PRs #494, #495 and #496, all still open, so they are not on main.
+
+**Snapshot:** the weekly `goal-review.yml` cron (Mon 09:00 UTC) did not run on 12-14. GitHub dropped it: no run is listed. I dispatched it by hand at 06:06 UTC and it passed. `seo/rank-snapshots/2026-12-15.json` covers 11-17 → 12-14. Result: 0/47 in top-3, unchanged. `định cư malaysia` is still the only ranked keyword (22.5). **Nothing to defend.**
+
+**What the data says:** across both properties, Search Console returned only **91 distinct queries** for the 28 days (42 in the window before). That is a discovery problem, not a ranking problem: 46 of 47 tracked keywords have zero impressions. It fits the frozen blog sitemap (#1535, P0): 45 VI articles published since 15/10 are in no sitemap, and the file still lists 153 URLs today (checked 12-15).
+
+**Queue:** no self-serve item. Every open task is waiting on Ray (same list as 12-13/12-14). Brochures PRs #467 and #470 are still open. I did not draft filler.
+
+**Indexation check:** 27 keyword target URLs fetched live. 26 return 200, are indexable and have one `<h1>`. The Malta CLP still 301s (#1524). Nothing new shipped in the last 14 days.
+
+**Needs Ray:** (1) the Rank Math sitemap re-save on the blog (or a go for the `.github/triggers/blog-sitemap-fix.txt` toggle), (2) merge Brochures #467 + #470 and PDP #494–#496.
+
+**Next:** once the sitemap lists ~200 URLs, check Search Console discovery the following week. Expanding `goal-keywords.json` from untracked queries needs PDP PR #489 merged (it saves the query list in the snapshot).
+
 ## 2026-12-15 — Goal review
 
 - **Tracked**: 47  ·  🥇 top-3: **0** (+0)  ·  🎯 striking: 0  ·  📄 page-2: 0  ·  🕳️ deep: 1  ·  ∅ not-ranking: 46
@@ -26,6 +166,65 @@ Weekly VN immigration-investment SEO rank reviews (most recent first).
 - **Regressions**: —
 - **Content gaps** (no page yet): hộ chiếu thứ hai, thị thực vàng, golden visa là gì, eb-5, thẻ xanh mỹ, đầu tư định cư mỹ, đầu tư định cư canada
 - **Quick wins** (striking 4–10, one push to top-3): —
+## 2026-12-14 — Execution tick: blog sitemap still frozen at 15/10; 45 new VI articles are in no sitemap (#1535 raised to P0)
+
+**De-dup first:** no SEO commit, goal-log entry or SEO task edit today before this run. The 12-11 and 12-13 logs are in PDP PRs #494 and #495, both still open. Rank data is still the 12-07 snapshot (0/47 in top-3, `định cư malaysia` at 22.5). The 12-14 snapshot runs at 09:00 UTC (`goal-review.yml`), after this tick, so I did not re-measure. **Nothing to defend.**
+
+**Queue:** I found no self-serve item. Every open P0/P1 task is waiting on Ray: a merge (Brochures #467, #470), a live-article paste (#1564, #1565, #1563, #1562), a WP admin change (#1524, #1537, #1538, #1539), or a scope decision (#1542 vs #1518, #1540 Nauru, US/Canada). So I ran an indexation audit instead of manufacturing a draft.
+
+**Finding (escalated, SEO #1535 → P0):** the blog's `/post-sitemap.xml` is still the 15/10 file: 153 URLs, newest lastmod 2026-10-15T06:34. A cache-busting query gives the same file, and LiteSpeed serves it `no-cache`, so the stale copy is Rank Math's own sitemap cache. WP REST lists 50 posts published since 15/10. **45 of them are in no sitemap** (I checked the post, page, category, khu-vuc, nhan-tam-trang and en sitemaps). On 11-13 the gap was 22, and it grows by one a day. The missing posts I sampled return 200, are index/follow and self-canonical, so Google can only find them through internal links (see #1544: few posts link to each other). The 153 listed URLs use the current `/<category>/<slug>/` permalinks and return 200. The file is stale, not wrong. `en-sitemap.xml` (our snippet) is current to 12-14.
+
+**Fix (Ray's call, about 10 seconds):** WP admin on the blog > Rank Math > Sitemap Settings > Save Changes. Or say go and I append a line to `.github/triggers/blog-sitemap-fix.txt` on the nac-marketing-omnichannel default branch, which toggles the sitemap module off and on. Either way, `/post-sitemap.xml` should then list about 200 URLs. If it freezes again, the Worker's REST publish isn't invalidating the cache, and the publisher needs a post-publish flush.
+
+**Indexation check:** 27 keyword target URLs fetched live. 26 return 200, are indexable and have one `<h1>`. The Malta CLP still 301s (#1524). Nothing else went live in the last 14 days.
+
+**Needs Ray:** the sitemap save above (highest leverage today), then the merges and pastes listed on 12-13.
+
+**Next:** read the 12-14 snapshot. Defend anything new in the top 10, and log the weekly review.
+
+## 2026-12-13 — Execution tick: NAC Residence Index head tags (#1182, #1560) re-shipped as Brochures PR #470
+
+**De-dup first:** no SEO commit, goal-log entry or SEO task edit today before this run. The 12-11 tick's log is in PDP PR #494 (open). The 12-12 run left no goal-log entry; per its agent report, it kept `đầu tư định cư giá rẻ` mapped to the cost article and filed #1565 (Panama threshold). Rank data is still the 12-07 snapshot (0/47 in top-3, `định cư malaysia` at 22.5). The next snapshot is due 12-14. I did not re-measure. **Nothing to defend.**
+
+**Checked, still open:** the cost article was not re-pushed. It still shows the old EB-5 fees (I-526E 3.675, I-829 3.750; #1564) and the flat Panama 500k (#1565), and it is still dated 10-09. Brochures PR #467 (6 keyword-first titles) is still open, and the live Malaysia/NZ titles are the old ones.
+
+**Shipped (pending merge): NAC-Program-Brochures PR #470.** This is the one auto-applicable task left. The live `/nac-residence-index/` had no meta description, canonical or og/twitter tags, and its title said 2025. A 12-07 run drafted the text tags (commit `4dec1385`), but that commit never got a PR, so Ray never saw it. #470 replaces it:
+- **Title:** "Chỉ Số Chương Trình Định Cư NAC — So Sánh 21 Chương Trình Đầu Tư" (64 chars). I dropped the year rather than changing it, because the page's data is still stamped 2025.
+- **Description:** 156 chars, using only facts already on the page (21 programmes, 12 criteria).
+- Self-canonical, plus og/twitter tags (summary card). og:image is the OTG passport icon that the Property Hub already uses (returns 200).
+- Head-only change, no new backslashes.
+
+The squash-merge was blocked by the session's permission check. **Undo:** close the PR.
+
+**Side finding:** `/og/nac-brochures-overview-2026.jpg` (og:image of `/brochures/`) and `/og/thailand-ltr-visa-2026.jpg` both return 404, so 2 pages share with no preview image. #1558 already covers this.
+
+**Indexation check:** 27 keyword target URLs fetched live. 26 return 200, are indexable and have one `<h1>`. The Malta CLP still 301s (#1524). Nothing new went live in the last 14 days apart from the 12-08 MM2H fix, which is still live.
+
+**Needs Ray:** merge Brochures PR #470 and PR #467, plus PDP PR #494 (12-11 log). Paste the cost-article fixes (#1564 EB-5 fees, #1565 Panama). Everything else listed on 12-08 → 12-11 is unchanged.
+
+**Next:** 12-14 rank snapshot → defend anything new in the top 10 and expand `goal-keywords.json` from untracked GSC queries.
+
+## 2026-12-11 — Execution tick: on-page audit of all keyword targets; 6 brochure titles rewritten keyword-first (Brochures PR #467, awaiting merge)
+
+**De-dup first:** no SEO commit, goal-log entry or SEO task today before this run. Rank data is still the 12-07 snapshot (0/47 in top-3, `định cư malaysia` at 22.5). I did not re-measure. **Nothing to defend.**
+
+**Audit (the item queued on 12-10):** fetched all 40 mapped target URLs live and checked whether the exact keyword is in title / meta description / H1. Result: the 12 CLPs carry their main keyword in all three (Malaysia included); the Malta CLP still 301s (#1524). The misses were already filed except one group: the homepage H1 (#1532), the Hub's 6 mapped keywords (#1557, #1542 for `đầu tư định cư châu âu`), the Portugal post (#1555). The new group: 6 brochures whose meta descriptions open with the keyword (PR #430, 11-17) but whose `<title>` did not, and 5 of them were already flagged "title too long".
+
+**Shipped (pending merge): NAC-Program-Brochures PR #467** — titles rewritten keyword-first, 54–61 chars, Title Case with lowercase "và" (VI bank R15):
+- Malaysia → "MM2H Là Gì? Malaysia My Second Home 2026" (`mm2h là gì`)
+- New Zealand → "Đầu Tư Định Cư New Zealand: Golden Visa 2026" (was 97 chars; `setLang` VI title synced)
+- Montenegro → "Định Cư Montenegro Qua Bất Động Sản (RBI)"
+- St Kitts → "Quốc Tịch St Kitts và Nevis Qua Đầu Tư (CBI)"
+- Antigua → "Quốc Tịch Antigua & Barbuda Qua Đầu Tư (CBI)"
+- Italy → "Định Cư Ý Qua Visa Đầu Tư — Cư Trú EU"
+All end "| NAC Consulting". No programme figures added. Parity 15/15 on all 6. The squash-merge was blocked by the session's permission check, so the PR is open for Ray; merge → wp-sync → live in ~30 s. SEO Tasks #1290 #1293 #1295 #1307 #1310 carry the PR link (flip to Applied once live). **Undo:** close the PR.
+
+**Indexation check:** 39 of 40 target URLs return 200, indexable, one `<h1>`; Malta CLP still 301s (#1524). Nothing new shipped live in the last 14 days besides the 12-08 MM2H fix, which is still live.
+
+**Needs Ray:** merge PR #467. Everything listed on 12-08 → 12-10 is unchanged (EB-5 fee fix #1564, SUV notice, US/Canada keyword call, #1524 …).
+
+**Next:** after #467 is live, confirm the 6 titles and flip the tasks. Then the remaining title misses that are word-order only (`golden visa new zealand`, `friendly nations visa panama`) stay as they are; next real item is `đầu tư định cư giá rẻ` (mapped to the cost article, appears nowhere on it) — decide whether to remap or drop.
+
 ## 2026-12-10 — Execution tick: no EB-5 page exists (12-09 note corrected); live cost article quotes EB-5 fees that changed on 30/11
 
 **De-dup first:** no SEO commit, goal-log entry or SEO task today before this run. Rank data is still the 12-07 snapshot (0/47 in top-3, `định cư malaysia` at 22.5). I did not re-measure. **Nothing to defend.**
@@ -92,6 +291,80 @@ Everything listed as blocked on 12-08 is unchanged.
 - **Regressions**: —
 - **Content gaps** (no page yet): hộ chiếu thứ hai, thị thực vàng, golden visa là gì, eb-5, thẻ xanh mỹ, đầu tư định cư mỹ, đầu tư định cư canada
 - **Quick wins** (striking 4–10, one push to top-3): —
+## 2026-12-03 — Execution tick: Canada gap scoped → keyword on hold; 4 live Canada articles still sell a closed visa (#1556)
+
+**De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-30 snapshot: 0/47 in top-3. I did not re-measure. **Nothing to defend.**
+
+**Scoped `đầu tư định cư canada` (the item queued on 11-27).** It is not a "no page" gap. The blog has 6 Canada articles, and Ray rejected the Canada pillar in September (SEO-1520, Not Approved / Archived). The bigger finding is that IRCC stopped taking new Start-Up Visa applications at 23:59 on 31/12/2025, and the Self-Employed route is paused ([IRCC notice, 19/12/2025](https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/immigration-measures-entrepreneurs.html)). Canada has no open investment route to anchor a page, so I did not draft one.
+- **Keyword on hold:** `goal-keywords.json` gives it a `hold` reason, and `goal-review.mjs` now leaves held keywords out of "Content gaps" and lists them on an "On hold" line. They are still measured, and the hold can be lifted when IRCC launches its entrepreneur pilot.
+- **Fact problem (hard rule #12), filed as 🚀 SEO Task #1556 (P1, needs Ray):** 4 live, indexed articles dated 03/05/2026 present the visa as an open 2026 route and never mention the closure: the SUV overview, the NZ AIP vs SUV comparison, the Toronto/Vancouver infographic and the case study. The task carries a dated VI+EN notice ready to paste in Notion. I did not edit any live post: editing in Notion re-publishes the post, so it is Ray's call. A 5th Site CMS row marked Posted ("So sánh các chương trình định cư Canada") returns 404.
+
+**Small fix:** a typo in the unpublished golden-visa explainer draft ("nứa" → "nữa").
+
+**Indexation check:** all 27 keyword target URLs fetched live. 26 return 200, are indexable and have one `<h1>`. The Malta CLP still 301s (#1524). Both explainer drafts (golden visa 11-26, second passport 11-27) are still Idea / Waiting to Review, so neither keyword has a `target_url` yet.
+
+**Still blocked on Ray:** #1556 (new), the 7 stacked open PRs (PDP #484 → #489 + this one; Brochures #448 → #456), review of the 2 explainer drafts, #1524 Malta redirect, the consolidation 301s + CPT noindex, and the EB-5 `[VERIFY]` items.
+
+**Next:** the only content gaps left are US (`eb-5`, `thẻ xanh mỹ`, `đầu tư định cư mỹ`), and they wait on the EB-5 verification. Next run: expand `goal-keywords.json` from the discovery queries once the 12-07 snapshot lands. Until then, run an on-page audit of the PDP targets.
+
+## 2026-12-02 — Execution tick: the weekly rank job now saves real untracked VN queries (discovery)
+
+**De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-30 snapshot (GSC 11-02 → 11-29): 0/47 in top-3, 47 with no exact-query impressions. I did not re-measure. **Nothing to defend.**
+
+**Why this item:** the 12-01 plan was "expand `goal-keywords.json` from real VN query data". I couldn't do that, because the data isn't saved anywhere. `goal-review.mjs` pulls up to 25k query × page rows from GSC but writes only the 47 tracked keywords to the snapshot, and this session has no GSC credentials. Guessing new keywords would be filler, so I fixed the job instead.
+
+**Shipped (this PR):** `scripts/goal-review.mjs` now adds a `discovery` block to each snapshot:
+- GSC query total, plus the untracked queries that have impressions (top 150).
+- Each query has its best position, impressions, clicks and ranking page, plus a `topical` flag (immigration-investment wording: định cư / quốc tịch / visa / golden / eb-5 …). Topical queries sort first.
+- The weekly goal-log entry gets a **Discovery** line with the top 8 on-topic queries.
+- Measurement only: no Notion or keyword-file writes. I tested it offline on a fake GSC map and ran `node --check`. **Undo:** revert the PR.
+- First real data: the Monday 12-07 09:00 UTC cron, or sooner by pushing `.github/triggers/goal-review.json`. The next tick then promotes the real on-topic queries into `goal-keywords.json`, one canonical URL each.
+
+**Indexation check:** I fetched all 27 keyword target URLs live. 26 return 200. The Malta CLP still 301s (#1524). Nothing new went live.
+
+**Still blocked on Ray (unchanged):** the 11-28 list, plus merging PDP #484 → #485 → #486 → #488 and Brochures #448 → #450 → #456, and reviewing the 2 explainer drafts.
+
+**Next:** after the 12-07 snapshot, expand the keyword set from `discovery`. Until then: the 9 brochures still need a real og:image (from each brochure's own hero image, not Unsplash).
+
+## 2026-12-01 — Execution tick: og/twitter tags match the keyword titles on 6 brochures (Brochures PR #456)
+
+**De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-30 snapshot (GSC 11-02 → 11-29): 0/47 in top-3, 47 with no exact-query impressions. I did not re-measure. **Nothing to defend.**
+
+**Why this item:** the 11-30 plan (audit og/twitter on the 6 brochures retitled in #448).
+
+**Shipped (Brochures PR #456, open, stacked on #450 → #448):**
+- **New Zealand:** og/twitter title + description and the JSON-LD `headline` were English and off-keyword ("New Zealand Golden Visa 2026 — Active Investor Plus Visa | NZD $5M Residency Guide"). They now mirror the VI keyword title and meta. I dropped "passport ranked #6, citizenship in 5 years" from the JSON-LD description (unverifiable absolutes, hard rule #12).
+- **Antigua, Italy, Malaysia, St Kitts, Montenegro had no og/twitter tags at all.** I added og:type/site_name/locale/url/title/description and a twitter `summary` card, reusing each page's own title, meta and canonical. No new copy.
+- No og:image added: there is no real cover image yet. NZ still points at an Unsplash photo.
+- Parity 15/15 on all 6. **Undo:** revert the PR.
+
+**Indexation check:** I fetched all 27 keyword target URLs live. 26 return 200. The Malta CLP still 301s (#1524). Nothing new went live: PDP #484/#485/#486 and Brochures #448/#450 are still open, and the 2 explainers are still drafts.
+
+**Still blocked on Ray (unchanged):** the 11-28 list, plus merging PDP #484 → #485 → #486 → this, and Brochures #448 → #450 → #456.
+
+**Next:** the on-page queue is empty until Ray merges or decides. Next run: expand `goal-keywords.json` from real VN query data (the snapshot's `contains` matches show where the site does get impressions), or give the 9 brochures a real og:image.
+
+## 2026-11-30 — Execution tick: 5 long brochure meta descriptions trimmed to ≤160 chars (Brochures PR #450)
+
+**De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-23 snapshot: 0/47 in top-3, 47 not ranking. I did not re-measure. **Nothing to defend.**
+
+**Why this item:** the 11-29 plan. The Cyprus keyword and the 3 CLP copy items are still waiting on Ray.
+
+**Shipped (Brochures PR #450, open, stacked on #448):** these 5 meta descriptions now start with the tracked keyword:
+- Thailand: 310 → 158 chars
+- Malta: 266 → 159
+- New Zealand: 259 → 158
+- St Kitts: 181 → 150
+- Montenegro: 171 → 154
+
+They use the same facts as before. I dropped two claims: Malta's "duy nhất" absolute and Montenegro's "ứng viên EU 2028" forecast (hard rule #12). The claims scanner finds 0 absolutes in the new text, and parity is 15/15. **Undo:** revert the PR.
+
+**Indexation check:** I fetched all 27 keyword target URLs live. 26 return 200. The Malta CLP still 301s (#1524). Nothing new went live since 11-28: PRs #484, #485, #448 and #450 are open, and the 2 explainers are still drafts.
+
+**Still blocked on Ray (unchanged):** the 11-28 list, plus merging PDP #484/#485 and Brochures #448 → #450, in that order.
+
+**Next:** the on-page queue is close to empty until Ray merges or decides. Next run: expand `goal-keywords.json` with real VN query data from GSC, or audit the og/twitter titles on the 6 retitled brochures so they match the #448 titles.
+
 ## 2026-11-30 — Goal review
 
 - **Tracked**: 47  ·  🥇 top-3: **0** (+0)  ·  🎯 striking: 0  ·  📄 page-2: 0  ·  🕳️ deep: 0  ·  ∅ not-ranking: 47
@@ -100,14 +373,50 @@ Everything listed as blocked on 12-08 is unchanged.
 - **Regressions**: —
 - **Content gaps** (no page yet): hộ chiếu thứ hai, thị thực vàng, golden visa là gì, eb-5, thẻ xanh mỹ, đầu tư định cư mỹ, đầu tư định cư canada
 - **Quick wins** (striking 4–10, one push to top-3): —
-## 2026-11-23 — Goal review
+## 2026-11-29 — Execution tick: on-page audit of the 10 brochure targets; 6 brochure titles now carry their keyword (Brochures PR #448)
 
-- **Tracked**: 47  ·  🥇 top-3: **0** (+0)  ·  🎯 striking: 0  ·  📄 page-2: 0  ·  🕳️ deep: 0  ·  ∅ not-ranking: 47
-- **Avg position** (ranked set): —
-- **Gainers**: —
-- **Regressions**: —
-- **Content gaps** (no page yet): hộ chiếu thứ hai, thị thực vàng, golden visa là gì, eb-5, thẻ xanh mỹ, đầu tư định cư mỹ, đầu tư định cư canada
-- **Quick wins** (striking 4–10, one push to top-3): —
+**De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-23 snapshot: 0/47 in top-3, 47 not ranking. I did not re-measure. **Nothing to defend.**
+
+**Why this item:** the 11-28 plan. The Cyprus/Singapore/UK/Greece copy calls are still waiting on Ray, so I ran the brochure audit.
+
+**Audit (live fetch of the 10 brochure keyword targets; title, meta, H1, canonical, robots, exact phrase):** all 10 return 200, are indexable and have one `<h1>`; the 9 brochures are self-canonical (the `/brochures/` index served the WAF challenge to the audit, so I checked its title from source: it carries the phrase). The exact phrase was missing from the title on 6:
+- `quốc tịch antigua`, `định cư ý`, `mm2h là gì` (P1), `golden visa new zealand` + `đầu tư định cư new zealand`, `quốc tịch st kitts và nevis`, `định cư montenegro`.
+- Malta (`malta mprp`) and Thailand (`thái lan ltr visa`) already had it.
+
+**Shipped (Brochures PR #448, open):** the 6 titles now lead with the keyword, 54–65 chars (e.g. `MM2H Là Gì? Malaysia My Second Home — Cư Trú Dài Hạn | NAC`; `Golden Visa New Zealand — Đầu Tư Định Cư New Zealand 2026 | NAC`). The NZ `setLang` VI title was updated too. Parity check is 15/15 on all 6. Titles are hand-set in the HTML; no tool rewrites them. **Merge was denied for this session**, so it needs Ray. Merging to `main` fires `wp-sync`. **Undo:** revert the PR.
+
+**Also found, not changed:** 5 brochure meta descriptions run past ~160 chars and get cut in the SERP: Thailand 310, Malta 266, New Zealand 259, St Kitts 181, Montenegro 171. The keyword sits in the first 100 chars on all 5, so this is low priority.
+
+**Indexation check:** nothing new went live since 11-28 (PR #484 is still open; the 2 explainers are drafts).
+
+**Still blocked on Ray (unchanged):** the 11-28 list, plus merging PDP PR #484 and Brochures PR #448.
+
+**Next:** if Ray agrees, the Cyprus keyword and the 3 CLP copy items. Otherwise, trim the 5 long brochure meta descriptions (keyword first, ≤160 chars).
+
+## 2026-11-28 — Execution tick: on-page audit of the 12 country-page targets; Greece title now carries "golden visa hy lạp"
+
+**De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-23 snapshot: 0/47 in top-3, 47 not ranking. I did not re-measure. **Nothing to defend.**
+
+**Why this item:** the 11-27 plan was `đầu tư định cư canada` or a CLP on-page audit. NAC has no Canada (or US) programme, brochure or listing to anchor an article to, so I skipped the Canada gap and ran the audit.
+
+**Audit (live fetch of all 12 CLP targets; title, meta, H1, H2, canonical, robots, exact-phrase presence):** 11 return 200, are indexable, self-canonical and have one `<h1>`. The Malta CLP still 301s to Malaysia (#1524). Every tracked keyword is in its page title except two:
+- `golden visa hy lạp` (P1) appeared only in the meta description. It was in no title, H1 or body text.
+- `quốc tịch síp` (P2) is in the title but not in the H1 or meta. See "needs Ray" below.
+
+**Shipped (this PR):** Greece CLP title `Định cư Hy Lạp: Golden Visa & Bất động sản Hy Lạp | NAC` → `Golden Visa Hy Lạp & Định cư Hy Lạp qua Bất động sản | NAC` (57 chars). Both P1 phrases now appear exactly. The change is in `CLP_SEO` in `scripts/sync-notion-clp.mjs`, so the next sync keeps it. I also patched `country/gr.html` (title, og/twitter title, JSON-LD name) so it goes live without waiting for a sync. **Undo:** revert the PR.
+
+**Needs Ray (found in the audit, not changed, because each one is live copy or a keyword call):**
+1. **Cyprus title says "Quốc tịch Síp".** Cyprus closed citizenship by investment in 2020. A title that pairs property with citizenship over-promises (hard rule #12). Options: drop `quốc tịch síp` as a keyword, or retitle with "Thường trú Síp". I lean towards retiring the keyword.
+2. **Singapore H1 + chip:** "hộ chiếu hạng AAA thông qua Global Investor Programme". The GIP grants permanent residence, not a passport, and it is not a property route. The page also shows "Không dự án" (0 live listings), so it is a thin page holding a tracked keyword.
+3. **UK atlas H2, VI, is cut off:** "Bất Động Sản vàng tại" (EN: "One city. Five listings. One complete Zone 1."). This is the Country DB `Atlas Title` field.
+4. **Greece H1:** "định cư EU từ €250K". The headline thresholds are €800k (Attica) and €400k elsewhere; €250k applies only to conversion or restoration projects. This is the same issue as the 11-26 listing-name finding.
+
+**Indexation check:** the Greece CLP is live (200, indexable). The 11-26 and 11-27 explainers are still drafts, so there is nothing new to index-check.
+
+**Still blocked on Ray (unchanged):** #1537, #1538, #1539, #1524, #1535, #1521, the 5 orphan PDPs, #1540–#1542, #1544–#1547, #1536, cockpit access for blog re-pushes (#1534, #1461, #1527), the EB-5 `[VERIFY]` items, the 11-25 meta fix merge + Portugal title, the 10 under-threshold "(Golden Visa)" listing names, and review of the 2 explainer drafts.
+
+**Next:** if Ray agrees, retire `quốc tịch síp` and fix the 3 CLP copy items in the Country DB. Otherwise, run an on-page audit of the 10 brochure targets.
+
 ## 2026-11-27 — Execution tick: "hộ chiếu thứ hai" explainer drafted into Site CMS
 
 **De-dup first:** there were no SEO commits, goal-log entries or Goal Reviews rows today before this run. Rank data is the 11-23 snapshot: 0/47 in top-3, 47 not ranking. I did not re-measure. **Nothing to defend.**
@@ -192,6 +501,14 @@ I did not edit any listing. This is a compliance/trust issue rather than SEO, so
 
 **Next:** the slash-less 301 is now fixed for every consumer in the repo. Next run: on-page audit of the 5 blog keyword targets (title/H1/meta vs. keyword), since #1544 interlinking is waiting on Ray.
 
+## 2026-11-23 — Goal review
+
+- **Tracked**: 47  ·  🥇 top-3: **0** (+0)  ·  🎯 striking: 0  ·  📄 page-2: 0  ·  🕳️ deep: 0  ·  ∅ not-ranking: 47
+- **Avg position** (ranked set): —
+- **Gainers**: —
+- **Regressions**: —
+- **Content gaps** (no page yet): hộ chiếu thứ hai, thị thực vàng, golden visa là gì, eb-5, thẻ xanh mỹ, đầu tư định cư mỹ, đầu tư định cư canada
+- **Quick wins** (striking 4–10, one push to top-3): —
 ## 2026-11-23 — Execution tick: Property Hub listing links skip the 301 (Hub PR #364)
 
 **De-dup first:** today has no SEO commits, goal-log entries or 🚀 SEO Tasks edits before this run. The 11-23 snapshot isn't out yet (`goal-review.yml` runs Mon 09:00 UTC, and it was 06:10 UTC). I read `2026-11-16.json` and did not re-measure: 0/47 in top-3. **Nothing to defend.**

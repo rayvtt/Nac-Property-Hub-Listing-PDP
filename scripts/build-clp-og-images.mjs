@@ -68,8 +68,17 @@ const esc = (s) => String(s ?? '')
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
   .replace(/"/g, '&quot;').replace(/'/g, '&apos;');
 
-const stripInline = (s) => String(s ?? '')
-  .replace(/<\/?(?:strong|em|b|i)\b[^>]*>/gi, '')
+// cheerio runs with decodeEntities:false, so tagline HTML arrives still
+// entity-encoded ("Invest &amp; reside"). Decode before esc() re-encodes it,
+// otherwise the card prints a literal "&amp;" (every CLP card did, 12-2026).
+const decodeEntities = (s) => String(s ?? '')
+  .replace(/&nbsp;/g, ' ')
+  .replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+  .replace(/&quot;/g, '"').replace(/&(?:#39|apos);/g, "'")
+  .replace(/&amp;/g, '&');
+
+const stripInline = (s) => decodeEntities(String(s ?? '')
+  .replace(/<\/?(?:strong|em|b|i)\b[^>]*>/gi, ''))
   .replace(/\s+/g, ' ').trim();
 
 // CLP taglines wrap a tight headline phrase in <strong>…</strong> followed by
@@ -187,10 +196,19 @@ async function fetchAsDataUri(url, attempt = 1) {
       }
       return null;
     }
-    const buf = Buffer.from(await res.arrayBuffer());
+    let buf = Buffer.from(await res.arrayBuffer());
     if (!buf.length) return null;
-    const ct = (res.headers.get('content-type') || '').split(';')[0].trim()
-      || (url.endsWith('.png') ? 'image/png' : 'image/jpeg');
+    // resvg only rasterises PNG / JPEG / GIF. A WebP or AVIF hero (several WP
+    // uploads are .webp) was embedded as-is and rendered as an empty panel —
+    // the Cyprus card showed two blank Limassol slots (12-2026). Sniff the real
+    // bytes and transcode anything else to JPEG; if that is impossible, return
+    // null so the caller moves on to the next candidate instead.
+    let ct = sniffImage(buf);
+    if (!ct) {
+      buf = await toJpeg(buf);
+      if (!buf) return null;
+      ct = 'image/jpeg';
+    }
     return `data:${ct};base64,${buf.toString('base64')}`;
   } catch {
     if (attempt < 3) {
@@ -199,6 +217,25 @@ async function fetchAsDataUri(url, attempt = 1) {
     }
     return null;
   }
+}
+
+function sniffImage(buf) {
+  if (buf.length < 4) return null;
+  if (buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47) return 'image/png';
+  if (buf[0] === 0xff && buf[1] === 0xd8) return 'image/jpeg';
+  if (buf.slice(0, 3).toString('ascii') === 'GIF') return 'image/gif';
+  return null; // WebP, AVIF, SVG, HTML error page… — not drawable by resvg
+}
+
+let sharpMod;
+async function toJpeg(buf) {
+  if (sharpMod === undefined) {
+    try { sharpMod = (await import('sharp')).default; }
+    catch { sharpMod = null; console.warn('  ⚠ sharp unavailable — WebP/AVIF heroes will be skipped'); }
+  }
+  if (!sharpMod) return null;
+  try { return await sharpMod(buf).rotate().jpeg({ quality: 86 }).toBuffer(); }
+  catch { return null; }
 }
 
 // Walk the candidate pool, fetching each until we have N successful images.
@@ -284,6 +321,9 @@ function rightTextPanel(m, rightX, panelTitle = 'PROPERTY · HUB') {
   const enSize = fitSingleLineFontSize(m.taglineEn || '', TAGLINE_W, 22, 16);
 
   const primaryName = m.nameVi || m.nameEn;
+  // Long names ("Vương Quốc Anh") ran past the right edge at the fixed 98px.
+  // Shrink to fit the panel; Cormorant italic at -1.5 tracking ≈ 0.46em/glyph.
+  const nameSize = fitSingleLineFontSize(primaryName || '', TAGLINE_W, 98, 56, 0.46);
 
   // Vertical layout — generous negative space, no bottom caption.
   const LOGO_SIZE = 52;
@@ -299,7 +339,7 @@ function rightTextPanel(m, rightX, panelTitle = 'PROPERTY · HUB') {
 
   <!-- Country name (VI, italic display) — gold, the single hero -->
   <text x="${rightX}" y="${nameY}" font-family="${FF_DISPLAY}"
-        font-size="98" font-style="italic" font-weight="500" fill="${GOLD}"
+        font-size="${nameSize}" font-style="italic" font-weight="500" fill="${GOLD}"
         letter-spacing="-1.5">
     ${esc(primaryName)}
   </text>
