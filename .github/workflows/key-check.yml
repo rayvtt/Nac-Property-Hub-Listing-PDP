@@ -1,0 +1,27 @@
+# One tiny call to see whether the repo's Claude API key still works. Thread branch only; not for main.
+name: key-check
+on:
+  push:
+    branches: ["claude/project-thread-rfvsaw"]
+    paths: [scripts/key-check/check.mjs]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: npm install --no-save --no-package-lock @anthropic-ai/sdk
+        working-directory: scripts/key-check
+      - env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node scripts/key-check/check.mjs scripts/key-check/result.json
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/key-check/result.json
+          git commit -m "key-check: result"
+          git push
