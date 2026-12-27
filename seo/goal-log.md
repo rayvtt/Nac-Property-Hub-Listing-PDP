@@ -2,6 +2,24 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-27 — Execution tick: corrected Grenada CBI article drafted; the live page promises a US visa in 6–10 months
+
+**De-dup first:** no execution tick today before this run. Rank data is the 12-21 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, so this run includes `claude/serene-fermat-0xl74n`.
+
+**Item advanced (queued 12-26, SEO-1568):** full VI + EN rewrite of the live *Grenada CBI 2026* article (WP 704), filed as a subpage of the task: https://app.notion.com/p/44348ec25e8681a88634d91613276245
+- **The live timeline is wrong.** It says 6–10 months to a US E-2 visa. The US statute (8 U.S.C. 1101(a)(15)(E), read) requires someone who gained citizenship through a financial investment to have been domiciled there for at least 3 continuous years before applying. Until now this rested on NAC's own article.
+- **Cost table recalculated** from IMA Grenada's fee table, family of 4 with 2 children under 17: 257,000 USD (fund), 342,000 USD (shared property), 422,000 USD (sole owner). Single applicant, fund: 244,000 USD. Agent and legal fees excluded.
+- **Grenada's own residence rule is not in force yet** (IMA Circular No. 2 of 2026). The 2029/2030 closing dates are still a European Commission proposal (Circular No. 4).
+- **Left out:** the old 100,000–200,000 USD figure for the US business; no official source sets one.
+- **Not confirmed:** the due diligence fee (5,000 USD in the fee table, 6,000 USD in IMA's FAQ), and the State Department's E-2 country list (403 here).
+- Nothing live was changed. Undo: delete the subpage.
+
+**Indexation check:** nothing shipped live by this loop in the last 14 days. 26 of 27 target URLs return 200 with one `<h1>` and no noindex; the Malta CLP still redirects to the Malaysia CLP (#1524). The newest entry in the blog `post-sitemap.xml` is still 2026-10-15 (#1535, P0).
+
+**Needs Ray:** (1) publish the Grenada draft; (2) take down or fix *Antigua vs Grenada* (SEO-1568); (3) OK the closing-date lines (SEO-1567); (4) approve or reject the 2 explainer drafts; (5) apply the Portugal draft (SEO-1555); (6) re-save the Rank Math sitemap on the blog (#1535); (7) merge PDP #501 and Brochures #485; (8) Malta redirect (#1524); (9) factual fixes: SEO-1556, 1563, 1564, 1565.
+
+**Next:** the same treatment for *Antigua vs Grenada 2026* (WP 738), whose conclusion rests on the wrong E-2 claim. If the PRs are still open, branch from `claude/serene-fermat-8mzxzl`.
+
 ## 2026-12-26 — Execution tick: Caribbean blog posts checked; 1 live comparison sells US E-2 access that Antigua does not have
 
 **De-dup first:** no execution tick today before this run. Rank data is the 12-21 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, so this run includes `claude/serene-fermat-k2vfgr`.
