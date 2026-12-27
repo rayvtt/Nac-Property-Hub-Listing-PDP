@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-27T13:27:43.266Z",
+  "keySet": true,
+  "ok": false,
+  "status": 401,
+  "type": "authentication_error",
+  "lowCredit": false
+}
