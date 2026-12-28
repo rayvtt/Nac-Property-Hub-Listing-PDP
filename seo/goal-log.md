@@ -2,6 +2,24 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-28 — Execution tick: corrected Antigua vs Grenada article drafted; its two main claims are both wrong
+
+**De-dup first:** no execution tick today before this run. Rank data is the 12-21 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, so this run includes `claude/serene-fermat-8mzxzl`.
+
+**Item advanced (queued 12-27, SEO-1568):** full VI + EN rewrite of the live *Antigua vs Grenada 2026* article (WP 738), filed as a subpage of the task: https://app.notion.com/p/44448ec25e868188a0bbde4a65721fd5
+- **An Antigua passport does not open the US E-2 visa.** Since 01/01/2026 the US has also suspended visitor, student and exchange visas for Antiguan nationals, with exceptions for existing visas and for dual nationals on another passport (White House proclamation, read; Grenada is not named in it).
+- **Antigua is not the cheaper one.** On official fees, a family of 4 with 2 children under 12 pays 263,500 USD in Antigua and 257,000 USD in Grenada (fund route). Property: 333,500 vs 342,000 USD (shared).
+- **New since 12-26:** the European Commission's report COM(2026) 714 of 23/12/2026 (read) says all 5 Caribbean countries, Grenada and Saint Lucia included, have indicated that they intend to phase out by 01/02/2029. Grenada's own last notice (01/12) says talks continue. The Grenada and second-passport drafts and the SEO-1567 replacement lines now say this.
+- **Added to SEO-1567:** the live Antigua brochure does not mention the US restrictions either.
+- **Not confirmed:** the US visa bond for Grenadian nationals (law firms only; the State Department page returns 403 here), so the draft leaves it out.
+- Nothing live was changed. Undo: delete the subpage; the other edits are in Notion page history.
+
+**Indexation check:** nothing shipped live by this loop in the last 14 days. 26 of 27 target URLs return 200 with one `<h1>` and no noindex; the Malta CLP still redirects to the Malaysia CLP (#1524). The newest entry in the blog `post-sitemap.xml` is still 2026-10-15 (#1535, P0).
+
+**Needs Ray:** (1) take down *Antigua vs Grenada* or replace it with the draft; (2) publish the Grenada draft; (3) OK the Antigua brochure and closing-date lines (SEO-1567); (4) approve or reject the 2 explainer drafts; (5) apply the Portugal draft (SEO-1555); (6) re-save the Rank Math sitemap on the blog (#1535); (7) merge PDP #501 and Brochures #485; (8) Malta redirect (#1524); (9) factual fixes: SEO-1556, 1563, 1564, 1565.
+
+**Next:** *Nauru CBI 2026* (WP 721), the last live article known to repeat the Antigua E-2 claim and the old prices. If the PRs are still open, branch from `claude/serene-fermat-mbrrrv`.
+
 ## 2026-12-27 — Execution tick: corrected Grenada CBI article drafted; the live page promises a US visa in 6–10 months
 
 **De-dup first:** no execution tick today before this run. Rank data is the 12-21 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, so this run includes `claude/serene-fermat-0xl74n`.
