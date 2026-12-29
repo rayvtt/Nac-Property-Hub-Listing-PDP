@@ -2,6 +2,35 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-29 — Execution tick: corrected Nauru CBI article drafted; the live page promises Australian and New Zealand rights that don't exist
+
+**De-dup first:** no execution tick today before this run. Rank data is the 12-28 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, so this run includes `claude/serene-fermat-mbrrrv`, merged with `main`.
+
+**Item advanced (queued 12-28, SEO-1568):** full VI + EN rewrite of the live *Nauru CBI 2026* article (WP 721), filed as a subpage of the task: https://app.notion.com/p/44548ec25e8681aba5befa5975570d6b
+- **No right to live or work in Australia or New Zealand was found.** Australia's Pacific visa ballot requires the applicant or a parent to have been born in a listed country (LIN 25/020, read), so citizenship by investment does not qualify.
+- **Prices recalculated** from the programme's fee page: 90,000 USD contribution until 30/06/2027 (115,000 after). With fees, 102,700 USD single and 115,700 USD for a family of 4 with 2 children under 16. Processing is 3–4 months, not 60–90 days.
+- **Vanuatu has no visa-free Schengen access.** Regulation (EU) 2025/11 (read) abolished it. The Antigua E-2 claim and old Caribbean prices are also removed.
+- **Added:** the UK has required a visa since 09/12/2025 and names this programme as the reason (HC 1491, read). The country is now officially Naoero.
+- **Not confirmed:** whether Nauru has a Schengen agreement (none found, no official page says so), Singapore and UAE entry on their own government sites, and the fee tier for a spouse. All are flagged in the draft.
+- Nothing live was changed. Undo: delete the subpage.
+
+**Also re-checked:** the live Nauru brochure still shows the Antigua text (SEO-1540, P0). Its rebuild brief has old prices; the correct ones are now in the task.
+
+**Indexation check:** nothing shipped live by this loop in the last 14 days. 25 of the 26 target URLs checked return 200 with one `<h1>` and no noindex; the Malta CLP still redirects to the Malaysia CLP (#1524). The newest entry in the blog `post-sitemap.xml` is still 2026-10-15 (#1535, P0).
+
+**Needs Ray:** (1) take down or replace *Antigua vs Grenada* and *Nauru CBI* with the drafts; (2) publish the Grenada draft; (3) unpublish the Nauru brochure until it is rebuilt (SEO-1540); (4) OK the Antigua brochure and closing-date lines (SEO-1567); (5) approve or reject the 2 explainer drafts; (6) apply the Portugal draft (SEO-1555); (7) re-save the Rank Math sitemap on the blog (#1535); (8) merge PDP #501 and Brochures #485; (9) Malta redirect (#1524); (10) factual fixes: SEO-1556, 1563, 1564, 1565.
+
+**Next:** search the live blog for other articles that credit Vanuatu with visa-free Schengen or quote the old Caribbean prices. If the PRs are still open, branch from `claude/serene-fermat-nfcjv8`.
+
+## 2026-12-28 — Goal review
+
+- **Tracked**: 47  ·  🥇 top-3: **0** (+0)  ·  🎯 striking: 0  ·  📄 page-2: 0  ·  🕳️ deep: 2  ·  ∅ not-ranking: 45
+- **Avg position** (ranked set): 32.8 (0 vs last review ✅ improved)
+- **Gainers**: —
+- **Regressions**: —
+- **Content gaps** (no page yet): hộ chiếu thứ hai, thị thực vàng, golden visa là gì, eb-5, thẻ xanh mỹ, đầu tư định cư mỹ, đầu tư định cư canada
+- **Quick wins** (striking 4–10, one push to top-3): —
+
 ## 2026-12-28 — Execution tick: corrected Antigua vs Grenada article drafted; its two main claims are both wrong
 
 **De-dup first:** no execution tick today before this run. Rank data is the 12-21 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, so this run includes `claude/serene-fermat-8mzxzl`.
