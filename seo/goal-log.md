@@ -2,6 +2,28 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-30 — Execution tick: corrected Vanuatu article drafted; the live page sells visa-free Schengen and UK access that no longer exists
+
+**De-dup first:** no execution tick today before this run. Rank data is the 12-28 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, so this branch includes `claude/serene-fermat-nfcjv8`, merged with `main`.
+
+**Item advanced (queued 12-29, SEO-1568):** scanned all 207 live blog posts for the Vanuatu claim and the old Caribbean prices, then wrote a full VI + EN rewrite of the live *Vanuatu DSP 2026* article (WP 715), filed as a subpage of the task: https://app.notion.com/p/44648ec25e86817aae49c282024218fa
+- **Vanuatu passports need a visa for Schengen and the UK.** Regulation (EU) 2025/11 and the UK visa national list (both read). The UK rule dates from 19/07/2023.
+- **Prices recalculated** from the Vanuatu Citizenship Office's fee page, which opened today: 135,000 USD single and 185,000 USD for a family of 4, due diligence included, agent fees excluded. The live article's 165,000 USD "1 to 3 children" price only covers 1 child.
+- **Replacement lines** for 3 more posts that repeat the error or its conclusion: WP 730, 935, 716.
+- **Old Caribbean prices:** no new article found. The remaining ones (WP 662, 759, 992) are already in SEO-1567.
+- **Not confirmed:** whether the 5,000 USD due diligence fee is per application, and when the state fee is due (the fee page and the 2019 order disagree). Both are flagged in the draft.
+- Nothing live was changed. Undo: delete the subpage.
+
+**Found while scanning, filed as new tasks:**
+- **SEO-1569 (P0):** two live articles (WP 685, WP 723) sell Malta citizenship by investment, which the EU Court ruled unlawful on 29/04/2025. Eight more posts mention it as an option.
+- **SEO-1570 (P1):** the Property Hub shows a Live "Vanuatu DSP" listing (NAC-39) with a yield and an IRR but no property, a stock photo, and the wrong claim that the DSP is a property purchase.
+
+**Indexation check:** nothing shipped live by this loop in the last 14 days. 26 of 27 target URLs return 200 with one `<h1>` and no noindex; the Malta CLP still redirects to the Malaysia CLP (#1524). The newest entry in the blog `post-sitemap.xml` is still 2026-10-15 (#1535, P0).
+
+**Needs Ray:** (1) take down or replace the Vanuatu, *Antigua vs Grenada* and Nauru articles with the drafts; (2) take down the 2 Malta citizenship articles (SEO-1569); (3) set NAC-39 to Draft (SEO-1570); (4) publish the Grenada draft; (5) unpublish the Nauru brochure until it is rebuilt (SEO-1540); (6) OK the Antigua brochure and closing-date lines (SEO-1567); (7) approve or reject the 2 explainer drafts; (8) apply the Portugal draft (SEO-1555); (9) re-save the Rank Math sitemap on the blog (#1535); (10) merge the SEO work: PDP #501 now conflicts with `main`, while `claude/serene-fermat-k1ifx5` holds the same work plus 12-23 → 12-30 and merges cleanly; Brochures #485; (11) Malta redirect (#1524); (12) factual fixes: SEO-1556, 1563, 1564, 1565.
+
+**Next:** corrected Malta article (residence programme, MPRP) to replace WP 685, then *Malta vs Cyprus* (WP 723). If the PRs are still open, branch from `claude/serene-fermat-k1ifx5`.
+
 ## 2026-12-29 — Execution tick: corrected Nauru CBI article drafted; the live page promises Australian and New Zealand rights that don't exist
 
 **De-dup first:** no execution tick today before this run. Rank data is the 12-28 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, so this run includes `claude/serene-fermat-mbrrrv`, merged with `main`.
