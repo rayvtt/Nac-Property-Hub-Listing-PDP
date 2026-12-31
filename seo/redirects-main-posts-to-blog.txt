@@ -3,6 +3,7 @@
 # Rows below have a live twin on blog.nomadassetcollective.com (same slug, or same title).
 # Apply in WP admin (Rank Math -> Redirections, 301) or paste above "# BEGIN WordPress" on Apache/LiteSpeed.
 #
+# 2026-12-31: the 2 Malta rows go to the accurate replacement articles, not their same-slug twins (SEO-1569).
 # ---- same slug on the blog (43) ----
 Redirect 301 /5-sai-lam-pho-bien-khi-dau-tu-lay-thuong-tru-nuoc-ngoai-va-cach-tranh/ https://blog.nomadassetcollective.com/goc-nhin-nac/5-sai-lam-pho-bien-khi-dau-tu-lay-thuong-tru-nuoc-ngoai-va-cach-tranh/
 Redirect 301 /antigua-barbuda-cbi-2026-quoc-tich-caribbean-day-du-va-lo-trinh-den-ho-chieu-manh/ https://blog.nomadassetcollective.com/chuong-trinh-overview/antigua-barbuda-cbi-2026-quoc-tich-caribbean-day-du-va-lo-trinh-den-ho-chieu-manh/
@@ -34,8 +35,8 @@ Redirect 301 /italy-investor-visa-2026/ https://blog.nomadassetcollective.com/ch
 Redirect 301 /italy-investor-visa-2026-cu-tru-eu-qua-dau-tu-sang-tao-va-kinh-doanh/ https://blog.nomadassetcollective.com/cap-nhat/italy-investor-visa-2026-cu-tru-eu-qua-dau-tu-sang-tao-va-kinh-doanh/
 Redirect 301 /malaysia-mm2h-2026/ https://blog.nomadassetcollective.com/chuong-trinh-overview/malaysia-mm2h-2026/
 Redirect 301 /malaysia-mm2h-vs-new-zealand-active-investor-plus-2026-hai-con-duong-thuong-tru-chau-a-thai-binh-duong-danh-cho-nha-dau-tu-viet-nam/ https://blog.nomadassetcollective.com/so-sanh/malaysia-mm2h-vs-new-zealand-active-investor-plus-2026-hai-con-duong-thuong-tru-chau-a-thai-binh-duong-danh-cho-nha-dau-tu-viet-nam/
-Redirect 301 /malta-mein-2026-quoc-tich-eu-nhanh-nhat-va-nhung-dieu-nha-dau-tu-viet-can-biet/ https://blog.nomadassetcollective.com/chuong-trinh-overview/malta-mein-2026-quoc-tich-eu-nhanh-nhat-va-nhung-dieu-nha-dau-tu-viet-can-biet/
-Redirect 301 /malta-vs-cyprus-2026-so-sanh-hai-con-duong-cu-tru-dia-trung-hai-quoc-tich-eu-vs-thuong-tru-chien-luoc/ https://blog.nomadassetcollective.com/so-sanh/malta-vs-cyprus-2026-so-sanh-hai-con-duong-cu-tru-dia-trung-hai-quoc-tich-eu-vs-thuong-tru-chien-luoc/
+Redirect 301 /malta-mein-2026-quoc-tich-eu-nhanh-nhat-va-nhung-dieu-nha-dau-tu-viet-can-biet/ https://blog.nomadassetcollective.com/chuong-trinh-overview/chuong-trinh-thuong-tru-malta-mprp-va-quyen-di-lai-trong-khoi-schengen/
+Redirect 301 /malta-vs-cyprus-2026-so-sanh-hai-con-duong-cu-tru-dia-trung-hai-quoc-tich-eu-vs-thuong-tru-chien-luoc/ https://blog.nomadassetcollective.com/so-sanh/sip-hay-malta-gia-dinh-viet-nen-chon-dao-nao-lam-can-cu-chau-au/
 Redirect 301 /nauru-cbi-2026-phan-tich-chuong-trinh-quoc-tich-dau-tu-nho-nhat-the-gioi-co-hoi-thuc-te-hay-chi-la-ho-chieu-thu-hai/ https://blog.nomadassetcollective.com/phan-tich/nauru-cbi-2026-phan-tich-chuong-trinh-quoc-tich-dau-tu-nho-nhat-the-gioi-co-hoi-thuc-te-hay-chi-la-ho-chieu-thu-hai/
 Redirect 301 /nauru-ecrc-2026/ https://blog.nomadassetcollective.com/chuong-trinh-overview/nauru-ecrc-2026/
 Redirect 301 /new-zealand-active-investor-plus-2026/ https://blog.nomadassetcollective.com/goc-nhin-nac/new-zealand-active-investor-plus-2026/

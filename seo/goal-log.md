@@ -2,6 +2,25 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2026-12-31 — Execution tick: no new Malta article needed; 2 redirects retire the live pages that sell the unlawful citizenship scheme
+
+**De-dup first:** no execution tick today before this run. Rank data is the 12-28 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, so this branch includes `claude/serene-fermat-k1ifx5`, merged with `main`.
+
+**Item advanced (queued 12-30, SEO-1569):** the plan was a corrected Malta article. Two accurate ones are already live, so a third would compete for the same searches. Filed a ready-to-apply sheet as a subpage of the task instead: https://app.notion.com/p/44748ec25e86815cb933c2869863a923
+- **Redirect WP 685** (*Malta MEIN 2026*) to WP 4063 (Malta MPRP, live since 24/12), and **WP 723** (*Malta vs Cyprus*) to WP 3097 (*Síp Hay Malta*).
+- **Malta figures on both replacement pages match** the regulations (S.L. 217.26 with LN 310/2024 and LN 146/2025) and the agency's brochure, both read. The EU Court press release (C-181/23) was read again.
+- **Replacement lines** for WP 710, 716, 730, 751, 756, 763 and 944 (944 is a new find). WP 715 is covered by its rewrite. WP 935 (*Top 10 Hộ Chiếu*) should come down: its first and last entries are wrong.
+- **Malta brochure:** its article links go to WP 723 and promise EU citizenship, and one card says "free movement in 27 EU countries". New text for both is in the sheet.
+- `seo/redirects-main-posts-to-blog.txt`: the 2 Malta rows now point to the replacement articles.
+- **Not checked:** the Cyprus rules in WP 3097 (law-firm source), and the Maltese Act of July 2025 (its official pages block this environment).
+- Nothing live was changed. Undo: delete the subpage and revert this commit.
+
+**Indexation check:** nothing shipped live by this loop in the last 14 days. 26 of 27 target URLs return 200 with one `<h1>` and no noindex; the Malta CLP still redirects to the Malaysia CLP (#1524), so `định cư malta` has no working target page. The newest entry in the blog `post-sitemap.xml` is still 2026-10-15 (#1535, P0).
+
+**Needs Ray:** (1) add the 2 Malta redirects and unpublish WP 685, 723 and 935 (SEO-1569); (2) take down or replace the Vanuatu, *Antigua vs Grenada* and Nauru articles with the drafts (SEO-1568); (3) set NAC-39 to Draft (SEO-1570); (4) publish the Grenada draft; (5) unpublish the Nauru brochure until it is rebuilt (SEO-1540); (6) OK the Antigua brochure and closing-date lines (SEO-1567); (7) approve or reject the 2 explainer drafts; (8) apply the Portugal draft (SEO-1555); (9) re-save the Rank Math sitemap on the blog (#1535); (10) merge the SEO work: `claude/serene-fermat-t1x71u` holds everything in PDP #501 plus 12-23 → 12-31; Brochures #485; (11) Malta CLP redirect (#1524); (12) factual fixes: SEO-1556, 1563, 1564, 1565.
+
+**Next:** check the Cyprus rules in WP 3097 and the Cyprus brochure against the Cypriot migration department. If the PRs are still open, branch from `claude/serene-fermat-t1x71u`.
+
 ## 2026-12-30 — Execution tick: corrected Vanuatu article drafted; the live page sells visa-free Schengen and UK access that no longer exists
 
 **De-dup first:** no execution tick today before this run. Rank data is the 12-28 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, so this branch includes `claude/serene-fermat-nfcjv8`, merged with `main`.
