@@ -2,6 +2,23 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2027-01-01 — Execution tick: Cyprus rules checked at source; the live brochure promises work, EU-wide and 5-year citizenship rights that don't exist
+
+**De-dup first:** no execution tick today before this run. Rank data is the 12-28 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, so this branch includes `claude/serene-fermat-t1x71u`, merged with `main`.
+
+**Item advanced (queued 12-31):** checked every Cyprus rule in WP 3097, the Cyprus brochure, 5 other posts and the comparison tool against the Cypriot government's own pages. Filed **SEO-1571 (P1)** with exact VI + EN replacement lines: https://app.notion.com/p/44848ec25e868102b276ff303a47384b
+- **WP 3097 is safe as the Malta redirect target.** Two lines need a fix: a 200,000 euro transfer minimum that is not in the official text, and children aged 18-25, who file their own application.
+- **Cyprus brochure, 4 material errors:** the spouse may work (both spouses must sign that they will not take employment), the right to live in the EU (Cyprus only), citizenship after 5 years (7 years within 10, plus the last 12 months, plus Greek B1), and 12.5% company tax (15% since 01/01/2026).
+- **WP 689** (*Cyprus PR 2026*) has the 5-year claim in its title. Smaller fixes for WP 773, 1007, 719 and 2398, and 4 fields in the comparison tool.
+- **Not confirmed:** whether years holding the permit from abroad count as legal residence; "fastest in the EU"; the brochure's VAT, yield and 60-day tax lines.
+- Nothing live was changed. Undo: archive SEO-1571, restore one line in the Malta sheet (SEO-1569) from page history, revert this commit.
+
+**Indexation check:** nothing shipped live by this loop in the last 14 days. 26 of 27 target URLs return 200 with one `<h1>` and no noindex; the Malta CLP still redirects to the Malaysia CLP (#1524). The newest entry in the blog `post-sitemap.xml` is still 2026-10-15, with 153 URLs against 208 live posts (#1535, P0).
+
+**Needs Ray:** (1) OK the Cyprus fixes (SEO-1571); (2) add the 2 Malta redirects and unpublish WP 685, 723 and 935 (SEO-1569); (3) take down or replace the Vanuatu, *Antigua vs Grenada* and Nauru articles with the drafts (SEO-1568); (4) set NAC-39 to Draft (SEO-1570); (5) publish the Grenada draft; (6) unpublish the Nauru brochure until it is rebuilt (SEO-1540); (7) OK the Antigua brochure and closing-date lines (SEO-1567); (8) approve or reject the 2 explainer drafts; (9) apply the Portugal draft (SEO-1555); (10) re-save the Rank Math sitemap on the blog (#1535); (11) merge the SEO work: `claude/serene-fermat-4jpjis` holds everything in PDP #501 plus 12-23 to 01-01; Brochures #485; (12) Malta CLP redirect (#1524); (13) factual fixes: SEO-1556, 1563, 1564, 1565.
+
+**Next:** the same source check for the Greece brochure and CLP against the Greek migration ministry, since `golden visa hy lạp` is one of the 2 keywords that rank. If the PRs are still open, branch from `claude/serene-fermat-4jpjis`.
+
 ## 2026-12-31 — Execution tick: no new Malta article needed; 2 redirects retire the live pages that sell the unlawful citizenship scheme
 
 **De-dup first:** no execution tick today before this run. Rank data is the 12-28 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, so this branch includes `claude/serene-fermat-k1ifx5`, merged with `main`.
