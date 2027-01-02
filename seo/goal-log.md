@@ -2,6 +2,24 @@
 
 Weekly VN immigration-investment SEO rank reviews (most recent first).
 
+## 2027-01-02 — Execution tick: Greece rules checked at source; the 15% buyer tax from 1 July 2027 is missing from the brochure, country page and 3 posts
+
+**De-dup first:** no execution tick today before this run. Rank data is the 12-28 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, and #501 now conflicts with `main`. This branch includes `claude/serene-fermat-4jpjis`, merged with `main` without conflicts.
+
+**Item advanced (queued 01-01):** checked the Greece brochure, country page, 5 posts and the comparison tool against the Greek Government Gazette, the migration ministry's January 2026 circular and the state procedures registry. Filed **SEO-1572 (P1)** with VI + EN replacement lines: https://app.notion.com/p/44948ec25e8681b1862dfdacbad6a7c4
+- **Transfer tax:** Law 5355/2026 (Art. 16 and 53) raises it from 3% to 15% for individual home buyers tax-resident outside the EU/EEA, for final contracts from 01/07/2027. With the municipal levy, a 250,000 euro home costs 38,625 euro in tax instead of 7,725. NAC Weekly No. 28 and 38 reported it; the brochure, WP 763, 691 and 675 still show 3.09% only, and the country page does not mention it.
+- **WP 763** (*Greece Golden Visa 2026* guide) says Airbnb letting is allowed and that the card lets you live and work across the EU. Both are wrong.
+- **Brochure:** claims a Vietnam-Greece tax treaty (talks only restarted in 2026), says several properties can be combined on the 250K route (one only), and has the old capital gains date (the suspension now runs to 31/12/2027) and rental tax bands.
+- WP 742 reads the 3,100-resident island rule as 3,100 km2. WP 701 and the comparison tool repeat the EU work claim.
+- **Not confirmed:** how the 15% applies to commercial-to-home conversions (this matters for the Athens listings), the deposit/bond/fund amounts, the 60-day fast track.
+- Nothing live was changed. Undo: archive SEO-1572 and revert this commit.
+
+**Indexation check:** nothing shipped live by this loop in the last 14 days. 26 of 27 target URLs return 200 with one `<h1>` and no noindex; the Malta CLP still redirects to the Malaysia CLP (#1524). The blog `post-sitemap.xml` still has 153 URLs, newest 2026-10-15, against 208 live posts (#1535, P0).
+
+**Needs Ray:** (1) OK the Greece fixes (SEO-1572); (2) everything listed on 01-01 is unchanged, except that the SEO work to merge is now `claude/serene-fermat-ok22pu`, which holds everything in PDP #501 plus 12-23 to 01-02.
+
+**Next:** the same source check for the Turkey brochure and country page (`đầu tư định cư thổ nhĩ kỳ`, `quốc tịch thổ nhĩ kỳ`). If the PRs are still open, branch from `claude/serene-fermat-ok22pu`.
+
 ## 2027-01-01 — Execution tick: Cyprus rules checked at source; the live brochure promises work, EU-wide and 5-year citizenship rights that don't exist
 
 **De-dup first:** no execution tick today before this run. Rank data is the 12-28 snapshot, not re-measured: 0 of 47 in the top 3. **Nothing to defend.** PDP #501 and Brochures #485 are still open, so this branch includes `claude/serene-fermat-t1x71u`, merged with `main`.
